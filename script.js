@@ -1,15 +1,10 @@
-/* ============================================================
-   script.js — Pawzi & Co. store
-   1. Helpers, storage and the server API
-   2. Catalog (built from the product cards in Index.html)
-   3. Product box (right sidebar) with quantity
-   4. Product detail view
-   5. Cart and totals
-   6. Checkout and orders
-   7. Accounts, profile pictures and order history
-   8. Animal views, search, filters, sorting
-   All server calls go to server.js. Prices and stock come from data/products.json.
-   ============================================================ */
+/*_________________________________________________________________________
+  |   JS for a "Pet care and Pet Supplies" E-commerce BSIT-1A Project     |
+  |        App Name: Pawzi & Co.      Group Name: Arasaka Corp.           |
+  |           Members: Lavina, Linux. de la Cerna, Joseph.                |
+  |               Bono, Chino. Bulanon, John Steve.                       |
+  |_______________________________________________________________________|
+*/
 
 /* ============================================================
    1. HELPERS, STORAGE AND THE SERVER API
