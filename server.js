@@ -1,5 +1,5 @@
 /* ============================================================
-   server.js — PetMart store server
+   server.js — Pawzi & Co. store server
    Node.js built-ins only. Data stays in local .json files:
      data/products.json  catalog, prices in centavos, stock
      data/accounts.json  account info with salted password hashes
@@ -16,8 +16,10 @@ const DATA_DIR = path.join(ROOT, "data");
 const PRODUCTS_FILE = path.join(DATA_DIR, "products.json");
 const ACCOUNTS_FILE = path.join(DATA_DIR, "accounts.json");
 const ORDERS_FILE = path.join(DATA_DIR, "orders.json");
+/* Render sets RENDER and PORT. Locally the server uses 127.0.0.1:4321. */
+const ON_RENDER = Boolean(process.env.RENDER);
 const PORT = Number(process.env.PORT) || 4321;
-const HOST = "127.0.0.1";
+const HOST = ON_RENDER ? "0.0.0.0" : "127.0.0.1";
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const PHONE_PATTERN = /^(09\d{9}|\+639\d{9})$/;
@@ -144,7 +146,7 @@ function sessionToken(req) {
   const cookies = String(req.headers.cookie || "").split(";");
   for (const part of cookies) {
     const pieces = part.trim().split("=");
-    if (pieces[0] === "petmart_session") return pieces.slice(1).join("=");
+    if (pieces[0] === "pawzi_session") return pieces.slice(1).join("=");
   }
   return "";
 }
@@ -162,7 +164,7 @@ function currentUser(req) {
 }
 
 function cookieHeader(token) {
-  return "petmart_session=" + token + "; HttpOnly; SameSite=Lax; Path=/; Max-Age=" + SESSION_HOURS * 3600;
+  return "pawzi_session=" + token + "; HttpOnly; SameSite=Lax; Path=/; Max-Age=" + SESSION_HOURS * 3600;
 }
 
 /* ---------- HTTP helpers ---------- */
@@ -315,7 +317,7 @@ async function handleApi(req, res, pathname) {
   if (pathname === "/api/auth/logout" && method === "POST") {
     const token = sessionToken(req);
     if (token) sessions.delete(token);
-    return sendJson(res, 200, { ok: true }, { "Set-Cookie": "petmart_session=; HttpOnly; SameSite=Lax; Path=/; Max-Age=0" });
+    return sendJson(res, 200, { ok: true }, { "Set-Cookie": "pawzi_session=; HttpOnly; SameSite=Lax; Path=/; Max-Age=0" });
   }
 
   if (pathname === "/api/auth/me" && method === "GET") {
@@ -575,7 +577,7 @@ const server = http.createServer((req, res) => {
 
 server.on("error", (error) => {
   if (error && error.code === "EADDRINUSE") {
-    console.error("Port " + PORT + " is already in use. Close the other PetMart server window and try again.");
+    console.error("Port " + PORT + " is already in use. Close the other Pawzi & Co. server window and try again.");
   } else {
     console.error(error);
   }
@@ -593,7 +595,8 @@ function resetDemoStock() {
 resetDemoStock();
 
 server.listen(PORT, HOST, () => {
-  console.log("PetMart server is running at http://" + HOST + ":" + PORT);
+  console.log("Pawzi & Co. server is running at http://" + HOST + ":" + PORT);
+  if (ON_RENDER) console.log("Render mode: listening on 0.0.0.0 with port " + PORT + ".");
   console.log("Demo stock reset: every product has " + DEMO_STOCK + " units.");
   console.log("Data files are in " + DATA_DIR);
 });

@@ -1,4 +1,4 @@
-/* Free the PetMart port before starting, so a leftover server does not block npm start. */
+/* Free the Pawzi & Co. port before starting, so a leftover server does not block npm start. */
 const { execSync } = require("child_process");
 
 const port = Number(process.env.PORT) || 4321;

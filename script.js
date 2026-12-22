@@ -1,5 +1,5 @@
 /* ============================================================
-   script.js — PetMart store
+   script.js — Pawzi & Co. store
    1. Helpers, storage and the server API
    2. Catalog (built from the product cards in Index.html)
    3. Product box (right sidebar) with quantity
@@ -14,8 +14,8 @@
 /* ============================================================
    1. HELPERS, STORAGE AND THE SERVER API
    ============================================================ */
-const KEY_CART = "petmart_cart_v1";
-const KEY_PINNED = "petmart_pinned_v1";
+const KEY_CART = "pawzi_cart_v1";
+const KEY_PINNED = "pawzi_pinned_v1";
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const PHONE_PATTERN = /^(09\d{9}|\+639\d{9})$/;
@@ -164,7 +164,7 @@ document.querySelectorAll(".animal-type").forEach(view => {
         price: toCentavos(priceText),          /* price in centavos */
         stock: null,                           /* price and stock are filled from the server */
         description: title + " is a " + categoryName.toLowerCase() + " product for " + animal +
-          "s. PetMart checks every item before packing and delivery.",
+          "s. Pawzi & Co. checks every item before packing and delivery.",
         card: card,
         starsText: stars ? stars.textContent.trim() : "",
         starsLabel: stars ? stars.getAttribute("aria-label") || "" : "",
