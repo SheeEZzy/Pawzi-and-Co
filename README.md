@@ -2,7 +2,7 @@
 
 Small pet store web app. The page is HTML, CSS and JavaScript. The server is Node.js with no extra packages. All data is in local `.json` files.
 
-## Run locally
+## Run locally in VS Code
 
 1. Install Node.js (version 18 or newer).
 2. Open a terminal in this folder.
@@ -17,17 +17,9 @@ npm start frees port 4321 first, so a leftover server will not block it. Change 
 
 Demo stock: every product gets 25 units again each time the server starts. Accounts and orders are kept in their `.json` files.
 
-## Run on Render
+## Running on Render
 
-1. Push this project to GitHub.
-2. Sign in at https://render.com and click **New** > **Web Service**.
-3. Connect the GitHub repo `Pawzi-and-Co`.
-4. Use these settings:
-   - **Language / Runtime:** Node
-   - **Build Command:** `npm install` (or leave it empty)
-   - **Start Command:** `npm start`
-   - **Instance Type:** Free
-5. Click **Create Web Service**. Render gives you a public link when the deploy ends.
+This project has been already pushed to Github and hosted on Render.
 
 On Render, the server listens on `0.0.0.0` and uses the port that Render gives it in `PORT`.
 Local use stays at `http://127.0.0.1:4321`.
