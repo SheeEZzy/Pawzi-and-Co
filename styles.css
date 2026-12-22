@@ -871,6 +871,32 @@ body{
 .field-input[aria-invalid="true"]{ border-color: #c62828; }
 .field-error{ margin: 2px 0 0; font-size: 12px; color: #c62828; }
 .field-error:empty{ display: none; }
+
+/* Password fields with a show/hide eye button */
+.password-field{ position: relative; margin-top: 4px; }
+.password-field .field-input{ margin-top: 0; padding-right: 44px; }
+.password-toggle{
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+.password-toggle:hover{ background: #fdf1fc; }
+.password-toggle:focus-visible{ outline: 2px solid #b03a9f; outline-offset: 1px; }
+.password-toggle .eye-slash{ display: none; }
+.password-toggle[aria-pressed="true"] .eye-open{ display: none; }
+.password-toggle[aria-pressed="true"] .eye-slash{ display: block; }
 .field-label{ margin: 6px 0 0; font-size: 12px; font-weight: 600; }
 
 /* Product detail view */

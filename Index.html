@@ -1875,7 +1875,13 @@
         <input class="field-input" id="signin-email" type="email" autocomplete="email" required>
         <p class="field-error" data-error-for="signin-email"></p>
         <label for="signin-password">Password</label>
-        <input class="field-input" id="signin-password" type="password" autocomplete="current-password" required>
+        <div class="password-field">
+          <input class="field-input" id="signin-password" type="password" autocomplete="current-password" required>
+          <button class="password-toggle" type="button" data-toggle-password="signin-password" aria-label="Show password" aria-pressed="false">
+            <svg class="eye-open" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            <svg class="eye-slash" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 4l16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
         <p class="field-error" data-error-for="signin-password"></p>
         <button class="add-to-cart" type="submit">Sign in</button>
         <p class="auth-switch">No account yet? <button class="link-btn" id="show-signup" type="button">Create account</button></p>
@@ -1895,10 +1901,22 @@
         <textarea class="field-input" id="signup-address" rows="2" autocomplete="street-address"></textarea>
         <p class="field-error" data-error-for="signup-address"></p>
         <label for="signup-password">Password (letters, numbers and symbols)</label>
-        <input class="field-input" id="signup-password" type="password" autocomplete="new-password" required>
+        <div class="password-field">
+          <input class="field-input" id="signup-password" type="password" autocomplete="new-password" required>
+          <button class="password-toggle" type="button" data-toggle-password="signup-password" aria-label="Show password" aria-pressed="false">
+            <svg class="eye-open" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            <svg class="eye-slash" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 4l16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
         <p class="field-error" data-error-for="signup-password"></p>
         <label for="signup-confirm">Confirm password</label>
-        <input class="field-input" id="signup-confirm" type="password" autocomplete="new-password" required>
+        <div class="password-field">
+          <input class="field-input" id="signup-confirm" type="password" autocomplete="new-password" required>
+          <button class="password-toggle" type="button" data-toggle-password="signup-confirm" aria-label="Show password" aria-pressed="false">
+            <svg class="eye-open" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            <svg class="eye-slash" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 4l16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
         <p class="field-error" data-error-for="signup-confirm"></p>
         <button class="add-to-cart" type="submit">Create account</button>
         <p class="auth-switch">Already have an account? <button class="link-btn" id="show-signin" type="button">Sign in</button></p>

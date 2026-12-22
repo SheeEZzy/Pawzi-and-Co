@@ -993,6 +993,30 @@ let authGate = false;
 let loginLockUntil = 0;
 let loginLockTimer = null;
 
+/* Eye buttons: show or hide the password typed in the field */
+const passwordToggles = document.querySelectorAll(".password-toggle");
+
+function hidePasswords() {
+  passwordToggles.forEach(button => {
+    const input = document.getElementById(button.dataset.togglePassword);
+    if (!input) return;
+    input.type = "password";
+    button.setAttribute("aria-pressed", "false");
+    button.setAttribute("aria-label", "Show password");
+  });
+}
+
+passwordToggles.forEach(button => {
+  const input = document.getElementById(button.dataset.togglePassword);
+  if (!input) return;
+  button.addEventListener("click", () => {
+    const show = input.type === "password";
+    input.type = show ? "text" : "password";
+    button.setAttribute("aria-pressed", String(show));
+    button.setAttribute("aria-label", show ? "Hide password" : "Show password");
+  });
+});
+
 function setAuthView(view) {
   authView = view === "signup" ? "signup" : "signin";
   signinForm.hidden = authView !== "signin";
@@ -1003,6 +1027,7 @@ function setAuthView(view) {
   authNote.textContent = "";
   clearFormErrors(signinForm);
   clearFormErrors(signupForm);
+  hidePasswords();
 }
 
 /* The whole store stays locked until a user signs in or creates an account. */
@@ -1147,6 +1172,7 @@ signinForm.addEventListener("submit", async event => {
       currentUser = data.user;
       userOrders = [];
       signinForm.reset();
+      hidePasswords();
       setAuthGate(false);
       if (accountDialog.open) accountDialog.close();
       updateAccountUI();
@@ -1190,6 +1216,7 @@ signupForm.addEventListener("submit", async event => {
       currentUser = data.user;
       userOrders = [];
       signupForm.reset();
+      hidePasswords();
       setAuthGate(false);
       if (accountDialog.open) accountDialog.close();
       updateAccountUI();
