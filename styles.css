@@ -1,0 +1,1300 @@
+/* ============================================================
+   1. COLORS AND SIZES — change values here, not further down
+   ============================================================ */
+:root{
+  --page-bg: #FDFBD4;                                  /* your pale yellow (kept) */
+  --pink-line: #d98bd8;                                /* border pink */
+  --pink-frame: linear-gradient(135deg, #ffc4f4, #e59ae9, #ff9ff0);
+  --panel-bg: #ffffff;
+  --text: #1b1b1b;
+
+  --sidebar-width: 140px;                 /* width of the left sidebar */
+  --animal-size: 64px;                    /* size of one animal icon circle */
+  --heading-height: 60px;
+  --main-content-width: 100%;             /* the main content area can grow to fill the space */
+
+  --line: 3px solid var(--pink-line);  /* set to 3px solid rgb(255,33,244) for the strong pink */
+  --font: system-ui, "Segoe UI", Arial, sans-serif;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+  margin: 0;
+  padding: 14px;
+  min-height: 100dvh;
+  background-color: var(--page-bg);
+  color: var(--text);
+  font-family: var(--font);
+}
+
+/* ============================================================
+   2. OUTER PINK FRAME
+   ============================================================ */
+.store-frame{
+  display: flex;
+  gap: 12px;
+  padding: 10px;
+  height: calc(100dvh - 28px);      /* 28px = top and bottom body padding */
+  overflow: hidden;                 /* the page itself does not scroll */
+  background: var(--pink-frame);
+  border-radius: 28px;
+}
+
+/* One shared look for the bordered panels */
+.sidebar, .header, .content{
+  background: var(--panel-bg);
+  border: var(--line);
+}
+
+/* ============================================================
+   3. LEFT SIDEBAR
+   ============================================================ */
+.sidebar{
+  flex: 0 0 var(--sidebar-width);          /* fixed width, does not grow */
+  min-height: 0;
+  border-radius: 22px;
+  padding: 12px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  overflow: hidden;         /* the capsule stays inside the sidebar */
+}
+
+/* Logo at the top */
+.sidebar-logo{
+  flex: 0 0 auto;
+}
+
+/* Thin line that separates the parts of the sidebar */
+.sidebar-line{
+  flex: 0 0 auto;
+  width: 100%;
+  border-top: 2px solid #f3d3f0;
+}
+.sidebar-line.bottom{ margin-top: auto; }   /* pushes the profile to the bottom */
+
+/* The animal icons */
+.animal-list{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.animal-btn{
+  flex: 0 0 auto;
+  width: var(--animal-size);       /* circle at rest */
+  height: var(--animal-size);
+  padding: 0;
+  border: var(--line);
+  border-radius: 999px;            /* circle, then capsule on hover */
+  background: var(--panel-bg);
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: width .25s ease, background .2s ease;
+}
+.animal-btn:hover{ background: #fdf1fc; width: 100%; }   /* hover: circle becomes capsule */
+/* the icon of the animal you are looking at */
+.animal-btn.is-active{
+  border-color: #b03a9f;
+  box-shadow: 0 0 0 3px #f6c9f2;
+}
+
+.animal-icon{
+  flex: 0 0 auto;
+  width: calc(var(--animal-size) - 6px);   /* 6px = left and right border */
+  height: calc(var(--animal-size) - 6px);
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.animal-name{
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 0;               /* hidden while the button is a circle */
+  transition: opacity .2s ease;
+}
+.animal-btn:hover .animal-name{ opacity: 1; }
+
+/* Profile at the bottom */
+.profile{
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 6px;
+  border: 0;
+  background: none;
+  border-radius: 14px;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+.profile:hover{ background: #fdf1fc; }
+
+.profile-circle{
+  width: 50px;
+  height: 50px;
+  border: var(--line);
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ============================================================
+   4. RIGHT COLUMN (header over content)
+   ============================================================ */
+.shell{
+  flex: 1;
+  min-width: 0;             /* stops flex children from overflowing */
+  min-height: 0;            /* lets the column shrink to the frame height */
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.header{
+  flex: 0 0 var(--heading-height);           /* the heading stays fixed at the top */
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 14px;
+  border-radius: 22px;
+}
+
+.search-bar{
+  flex: 0 1 560px;          /* search bar on the left, can shrink */
+  min-width: 0;
+  padding: 10px 20px;
+  border: var(--line);
+  border-radius: 999px;
+  background: var(--panel-bg);
+  font: inherit;
+  font-size: 18px;
+  outline: none;
+}
+.search-bar:focus{ box-shadow: 0 0 0 3px #ffe0fa; }
+
+.header-title{
+  flex: 0 1 auto;
+  min-width: 0;
+  margin: 0 auto;           /* stays in the middle of the free space */
+  padding: 5px 12px;
+  border-radius: 8px;       /* like the stock badge, with a smaller radius */
+  background: #fbe4f7;
+  color: #b03a9f;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Round icon buttons in the header (filters, pinned products and cart) */
+.cart-btn, .pinned-btn, .filter-btn{
+  position: relative;
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: var(--line);
+  border-radius: 50%;
+  background: var(--panel-bg);
+  color: var(--text);
+  cursor: pointer;
+}
+.cart-btn:hover, .pinned-btn:hover, .filter-btn:hover{ background: #fdf1fc; }
+.cart-btn svg, .pinned-btn svg, .filter-btn svg{ width: 22px; height: 22px; }
+
+/* The filters button shows only on tablet and phone sizes */
+.filter-btn{ display: none; }
+
+.cart-count{
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  background: #d98bd8;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* ============================================================
+   5. CONTENT PANEL
+   ============================================================ */
+.content{
+  flex: 1;
+  min-height: 0;            /* fits the rest of the screen, no page scroll */
+  overflow: hidden;
+  padding: 12px;
+  border-radius: 22px;
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+}
+
+/* Left part of the content panel: hero banner + product cards */
+.products-panel{
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.empty-message{
+  display: none;
+  margin: -8px 4px 16px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #b03a9f;
+  animation: fade-in .2s ease both;
+}
+
+/* ============================================================
+   5b. RIGHT SIDEBAR (filters on top, product box below)
+   ============================================================ */
+.right-sidebar{
+  flex: 0 0 290px;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.filters{
+  flex: 0 0 auto;           /* the filter tabs stay fixed above the product box */
+  display: flex;
+  flex-wrap: wrap;          /* pills drop to a new line when they do not fit */
+  gap: 8px;
+}
+
+.filter-pill{
+  flex: 0 0 auto;
+  padding: 6px 13px;
+  border: var(--line);
+  border-radius: 999px;
+  background: var(--panel-bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 12px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* Selected product box at the bottom of the right sidebar */
+.product-box{
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;         /* the box never scrolls */
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border: var(--line);
+  border-radius: 22px;
+  background: var(--panel-bg);
+}
+
+.selected-image{
+  flex: 0 1 auto;           /* the image gets smaller to fit the box */
+  width: 100%;
+  min-height: 0;
+  aspect-ratio: 1 / 1;
+  max-height: 190px;
+  object-fit: contain;
+  border-radius: 12px;
+  background: transparent;   /* the product photo sits on the white box, no pink backdrop */
+  display: block;
+}
+
+.selected-info{
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.selected-info h3{
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+
+.selected-price{
+  margin: 2px 0 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: #b03a9f;
+}
+
+.pin-btn{
+  flex: 0 0 auto;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--text);
+  cursor: pointer;
+}
+.pin-btn svg{ width: 24px; height: 24px; }
+.pin-btn:hover:not(:disabled){ background: #fdf1fc; }
+.pin-btn:disabled{ opacity: .3; cursor: default; }
+.pin-btn.is-pinned{ color: #b03a9f; }
+
+.stars{
+  color: #f5b800;
+  font-size: 16px;
+  line-height: 1;
+  letter-spacing: 1px;
+}
+
+.selected-stars{ font-size: 24px; }
+
+.add-to-cart{
+  margin-top: auto;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: #d98bd8;
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.add-to-cart:hover:not(:disabled){ background: #c277c1; }
+.add-to-cart:disabled{ opacity: .55; cursor: default; }
+
+/* Compact pill size when the filter tabs sit in the right sidebar */
+.right-sidebar .filter-pill{ font-size: 11px; padding: 6px 11px; }
+.filter-pill:hover{ background: #fdf1fc; }
+.filter-pill.is-active{ background: #f6c9f2; }
+
+/* One product view per animal. Only the active view is shown. */
+.animal-type{
+  display: none;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+.animal-type.is-active{
+  display: flex;
+  flex-direction: column;
+}
+
+.content-row{
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr;          /* main area only, no image box */
+  grid-template-rows: minmax(0, 1fr);
+  gap: 12px;
+}
+
+/* ---------- HERO BANNER ----------
+   One banner = .hero-banner box + .hero-img (banner picture)
+              + .hero-character (cut-out character in front of the banner).
+   The box does NOT hide what goes outside (overflow stays visible),
+   so the character can overlap outside the box, top and bottom.
+
+   To add a new hero banner design:
+   1. Copy one hero block in Index.html. Change the design class name,
+      for example "hero-dog" becomes "hero-cat".
+   2. Copy the design class below (for example .hero-dog),
+      rename it, and change its numbers.
+
+   Each design only changes these 6 settings:
+   --char-height : character height, in % of the banner height (over 100% = taller than the box)
+   --char-right  : distance from the right edge of the box, in % of the banner width
+   --char-bottom : distance from the bottom edge (negative = feet go below the box)
+   --char-clip   : cuts off parts of the character ("none" = no cut)
+   --space-top   : free space above the box so the head is not cut off
+   --space-bottom: gap below the box before the products (bigger if the feet hang below) */
+.hero-banner{
+  --char-height: 254%;
+  --char-right: -4.3%;
+  --char-bottom: -91.5%;
+  --char-clip: inset(0 0 36% 0);
+  --space-top: 22%;        /* same on every design, so the banner stays in one place */
+  --space-bottom: 18px;
+
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  aspect-ratio: 1500 / 500;   /* same box size on every animal page */
+  /* margins hold the free space for the character above and below the box */
+  margin: var(--space-top) 0 var(--space-bottom);   /* left aligned: banner and character stay together at the top left */
+  border-radius: 22px;
+  border: var(--line);
+  background: var(--panel-bg);
+  overflow: visible;         /* lets the character go outside the box */
+}
+.hero-img{
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  display: block;
+  border-radius: 19px;        /* 22px minus the 3px border */
+}
+.hero-character{
+  position: absolute;
+  right: var(--char-right);
+  bottom: var(--char-bottom);
+  height: var(--char-height);
+  width: auto;
+  max-width: none;
+  pointer-events: none;
+  user-select: none;
+  clip-path: var(--char-clip);
+}
+
+/* ---------- HERO BANNER DESIGNS ----------
+  Hero character design goes here. */
+
+/* DOG design: Korone overlaps only the top of the box.
+   Korone.png is a transparent cut-out (332 x 632).
+   Dawgs!.webp is 1500 x 500 and already has her body in it.*/
+.hero-dog{
+  /* Fit to the 1500 x 500 banner: scale 1.96, left 913, top -308.
+     The clip cuts off the part below the box bottom:
+     86.14 / 247.74 = 34.77% of the picture height. */
+  --char-height: 247.74%;
+  --char-right: -4.25%;
+  --char-bottom: -86.14%;
+  --char-clip: inset(0 0 34.77% 0);   /* no legs below the box */
+}
+
+/* CAT design: Koyori overlaps only the top of the box.
+   Cats-character.png is a transparent cut-out (467 x 714).
+   Cats!.webp is 1500 x 500 and already has her body in it.*/
+.hero-cat{
+  /* Fit to the 1500 x 500 banner: scale 1.49, left 740, top -242.
+     The clip cuts off the part below the box bottom:
+     321.4 / 1063.9 = 30.21% of the picture height. */
+  --char-height: 212.78%;
+  --char-right: 4.25%;
+  --char-bottom: -64.28%;
+  --char-clip: inset(0 0 30.21% 0);   /* no legs below the box */
+}
+
+/* HORSE design: Fenomeno overlaps only the top of the box.
+   Horses-character.png is a transparent cut-out (531 x 838).
+   Horse!.webp is 1500 x 500 and already has her body in it.*/
+.hero-horse{
+  /* Fit to the 1500 x 500 banner: scale 0.975, left 748, top -305.
+     The clip cuts off the part below the box bottom:
+     11.7 / 817 = 1.43% of the picture height. */
+  --char-height: 163.41%;
+  --char-right: 15.6%;
+  --char-bottom: -2.34%;
+    --char-clip: inset(0 0 1.43% 0);    /* no legs below the box */
+}
+
+/* The product area: sections stack, and it scrolls inside the panel */
+.main-content{
+  display: block;
+  min-height: 0;
+  height: 100%;             /* fills its column ... */
+  padding: 4px;
+  overflow-y: auto;         /* ... and only this area scrolls */
+  overflow-x: hidden;       /* the dog character hand must not make a sideways scroll bar */
+  scrollbar-gutter: stable; /* keeps the hero the same width when the scroll bar shows */
+}
+
+/* one product type section: title on top, cards in rows under it */
+.filter{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.filter > h3{
+  grid-column: 1 / -1;       /* the title takes the full row */
+  margin: 0;
+  font-size: 16px;
+}
+.filter.is-hidden{ display: none; }   /* hidden by the filter tabs */
+
+/* ---------- one product card ---------- */
+.product-card{
+  min-width: 0;              /* lets the card shrink instead of pushing out */
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px;
+  border: 2px solid var(--pink-line);
+  border-radius: 16px;
+  background: var(--panel-bg);
+  cursor: pointer;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.product-card:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(217,139,216,.35);
+}
+.product-card.is-selected{
+  border-color: #b03a9f;
+  box-shadow: 0 0 0 3px #f6c9f2;
+}
+.product-card.is-pinned{
+  border-color: #b03a9f;
+}
+
+.product-image{
+  max-height:150px;
+  max-width: 150px;
+  aspect-ratio: 1 / 1;       /* square photo on every card */
+  object-fit: cover;
+  border-radius: 12px;
+  background: #fdf1fc;
+  display: block;
+}
+
+.product-card h3{
+  margin: 0;
+  overflow-wrap: anywhere;   /* long names wrap, they do not stick out */
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.product-card p{
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: #b03a9f;
+}
+
+/* star rating on each card (replaces the old Add to Cart button) */
+.product-card .stars{
+  margin-top: auto;          /* sticks to the bottom of the card */
+}
+
+/* ============================================================
+   6. SMALL SCREENS
+   ============================================================ */
+@media (max-width: 900px){
+  .filter{ grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+
+  /* The page scrolls normally. The left sidebar becomes the footer. */
+  .store-frame{
+    flex-direction: column;
+    height: auto;
+    min-height: calc(100dvh - 28px);   /* 28px = top and bottom body padding */
+    overflow: visible;
+  }
+  .shell{ flex: 0 0 auto; }
+
+  .sidebar{
+    order: 2;                  /* footer: under the main content */
+    flex: 0 0 auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px 12px;
+    padding: 8px 10px;
+    overflow: visible;
+  }
+  .sidebar-logo{ padding: 0; }
+  .sidebar-line{ display: none; }             /* lines are only for the tall sidebar */
+  .animal-list{ flex-direction: row; width: auto; gap: 8px; }
+  .animal-btn, .animal-btn:hover{ width: var(--animal-size); }   /* no capsule in the footer */
+  .animal-name{ display: none; }
+  .profile{ flex-direction: row; margin-left: 0; gap: 6px; }
+
+  .header{ flex: 0 0 auto; flex-wrap: wrap; gap: 10px; padding: 10px 12px; }
+  .search-bar{ flex: 1 1 100%; font-size: 16px; }   /* search bar gets its own line */
+  .header-title{ flex: 1 1 auto; margin: 0; font-size: 12px; }
+  .filter-btn{ display: grid; }                     /* opens and closes the right sidebar */
+
+  /* Content flows with the page, so nothing gets cut off */
+  .content{ flex: 0 0 auto; flex-direction: column; overflow: visible; }
+  .products-panel{ flex: 0 0 auto; overflow: visible; }
+  .animal-type{ overflow: visible; }
+  .content-row{ display: block; overflow: visible; }
+  .main-content{ height: auto; overflow: visible; padding-right: 4px; scrollbar-gutter: auto; }
+
+  /* Right sidebar: closed by default, opens above the products */
+  .right-sidebar{ display: none; order: -1; flex: 0 0 auto; width: 100%; }
+  .right-sidebar.is-open{ display: flex; }
+  .selected-image{ max-height: 170px; }
+}
+
+@media (max-width: 520px){
+  body{ padding: 8px; }
+  .store-frame{ min-height: calc(100dvh - 16px); }   /* 16px = top and bottom body padding */
+  :root{ --animal-size: 46px; }
+  .filter{ grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+  .header{ padding: 8px 10px; gap: 8px; }
+  .search-bar{ font-size: 15px; padding: 8px 14px; }
+  .cart-btn, .pinned-btn, .filter-btn{ width: 38px; height: 38px; }
+  .cart-btn svg, .pinned-btn svg, .filter-btn svg{ width: 19px; height: 19px; }
+  .profile-circle{ width: 42px; height: 42px; }
+  .sidebar{ gap: 6px 8px; }
+  .selected-image{ max-height: 150px; }
+}
+
+/* ============================================================
+   7. BRAND, STOCK BADGES, QUANTITY, CART, CHECKOUT, ACCOUNT
+   ============================================================ */
+
+/* Left sidebar logo image placeholder */
+.sidebar-logo{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 0;
+}
+.sidebar-logo-img{
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  display: block;
+  border-radius: 50%;
+}
+
+/* Brand name and motto in the free space above the banner, left of the character */
+.hero-brand{
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 8px);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  pointer-events: none;
+}
+.hero-brand strong{
+  font-size: clamp(22px, 3vw, 38px);
+  line-height: 1;
+  color: #b03a9f;
+  letter-spacing: .5px;
+}
+.hero-brand span{
+  font-size: clamp(11px, 1.3vw, 15px);
+  color: var(--text);
+  opacity: .75;
+}
+
+/* Stock badge on cards, box and detail view */
+.stock-badge{
+  display: inline-block;
+  margin: 0;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  background: #eee;
+  color: #444;
+}
+.stock-badge.in{ background: #e3f5e6; color: #1c6b2a; }
+.stock-badge.low{ background: #fff1cc; color: #8a5a00; }
+.stock-badge.out{ background: #fde0e0; color: #a11b1b; }
+.product-card.is-out{ opacity: .6; }
+.product-card.is-hidden{ display: none; }
+
+/* Tabular numbers keep prices and totals in line */
+.selected-price, .product-card p, .detail-price, .totals dd,
+.cart-line-end strong, .order-items span:last-child{
+  font-variant-numeric: tabular-nums;
+}
+
+/* Quantity +/- control */
+.qty-control{
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.qty-control button{
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 2px solid var(--pink-line);
+  border-radius: 50%;
+  background: var(--panel-bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+.qty-control button:hover:not(:disabled){ background: #fdf1fc; }
+.qty-control button:disabled{ opacity: .35; cursor: default; }
+.qty-value{
+  min-width: 22px;
+  text-align: center;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.selected-row{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.limit-note{
+  margin: 0;
+  min-height: 16px;
+  font-size: 12px;
+  color: #b03a9f;
+}
+.limit-note:empty{ min-height: 0; }
+
+/* Sort control in the right sidebar */
+.sort-row{
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.sort-row label{ font-size: 12px; font-weight: 600; white-space: nowrap; }
+.sort-select{
+  flex: 1;
+  min-width: 0;
+  padding: 5px 8px;
+  border: var(--line);
+  border-radius: 999px;
+  background: var(--panel-bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 12px;
+}
+
+/* Small text buttons */
+.link-btn{
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #b03a9f;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.link-btn:disabled{ opacity: .4; cursor: default; text-decoration: none; }
+.box-actions{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+}
+.box-actions .add-to-cart{ margin-top: 0; flex: 1; }
+
+/* Dialogs (product detail, cart, checkout, confirmation, account) */
+.panel-dialog{
+  width: min(820px, calc(100vw - 24px));
+  max-height: calc(100dvh - 24px);
+  padding: 16px 18px;
+  border: var(--line);
+  border-radius: 22px;
+  background: var(--panel-bg);
+  color: var(--text);
+  font-family: var(--font);
+  overflow-y: auto;
+}
+.panel-dialog::backdrop{ background: rgba(70, 20, 70, .35); }
+.dialog-head{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.dialog-head h2{ margin: 0; font-size: 20px; }
+.dialog-close{
+  width: 34px;
+  height: 34px;
+  border: 2px solid var(--pink-line);
+  border-radius: 50%;
+  background: var(--panel-bg);
+  font: inherit;
+  cursor: pointer;
+}
+.dialog-close:hover{ background: #fdf1fc; }
+.panel-dialog label{ font-size: 12px; font-weight: 600; }
+.field-input{
+  width: 100%;
+  margin-top: 4px;
+  padding: 8px 12px;
+  border: 2px solid var(--pink-line);
+  border-radius: 12px;
+  background: var(--panel-bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+}
+.field-input:focus{ outline: none; box-shadow: 0 0 0 3px #ffe0fa; }
+.field-input[aria-invalid="true"]{ border-color: #c62828; }
+.field-error{ margin: 2px 0 0; font-size: 12px; color: #c62828; }
+.field-error:empty{ display: none; }
+.field-label{ margin: 6px 0 0; font-size: 12px; font-weight: 600; }
+
+/* Product detail view */
+.detail-body{
+  display: grid;
+  grid-template-columns: minmax(180px, 280px) 1fr;
+  gap: 18px;
+}
+.detail-image{
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  border-radius: 16px;
+  background: #fdf1fc;
+  display: block;
+}
+.detail-info{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.detail-meta{ margin: 0; font-size: 12px; opacity: .7; }
+.detail-info h3{ margin: 0; font-size: 20px; overflow-wrap: anywhere; }
+.detail-price{ margin: 0; font-size: 18px; font-weight: 800; color: #b03a9f; }
+.detail-desc{ margin: 4px 0; font-size: 14px; line-height: 1.45; }
+
+/* Cart */
+.cart-layout{
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 250px;
+  gap: 18px;
+}
+.cart-items{ display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.cart-line{
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 8px;
+  border: 2px solid #f3d3f0;
+  border-radius: 14px;
+}
+.cart-line img{
+  flex: 0 0 auto;
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #fdf1fc;
+  display: block;
+}
+.cart-line-info{ flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.cart-line-name{ margin: 0; font-size: 13px; font-weight: 600; overflow-wrap: anywhere; }
+.cart-line-meta{ margin: 0; font-size: 12px; opacity: .75; }
+.cart-line-end{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.cart-summary, .checkout-summary{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  border: 2px solid var(--pink-line);
+  border-radius: 16px;
+  min-width: 0;
+}
+.cart-summary h3, .checkout-summary h3{ margin: 0; font-size: 15px; }
+.promo-row{ display: flex; gap: 6px; }
+.promo-row input{ flex: 1; min-width: 0; margin-top: 0; }
+.promo-row button{
+  padding: 6px 12px;
+  border: var(--line);
+  border-radius: 999px;
+  background: var(--panel-bg);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.totals{ margin: 0; display: flex; flex-direction: column; gap: 4px; font-size: 13px; }
+.totals > div{ display: flex; justify-content: space-between; gap: 8px; }
+.totals dt{ margin: 0; }
+.totals dd{ margin: 0; }
+.totals .grand{
+  padding-top: 6px;
+  border-top: 2px solid #f3d3f0;
+  font-weight: 800;
+  font-size: 15px;
+}
+.cart-actions{ display: flex; gap: 10px; align-items: center; margin-top: 4px; }
+.cart-actions .add-to-cart{ margin-top: 0; flex: 1; }
+.cart-actions .link-btn{ white-space: nowrap; }
+.empty-note{ margin: 4px 0; font-size: 13px; color: #b03a9f; }
+
+/* Checkout */
+.checkout-grid{
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: 18px;
+}
+.checkout-fields{ display: flex; flex-direction: column; min-width: 0; }
+.checkout-fields h3{ margin: 0 0 6px; font-size: 15px; }
+.checkout-summary .add-to-cart{ margin-top: auto; }
+.radio-group{ margin: 10px 0 0; padding: 0; border: 0; }
+.radio-group legend{ font-size: 12px; font-weight: 700; margin-bottom: 2px; }
+.radio-group label{
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+/* Order items and order history */
+.order-items{
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+}
+.order-items li{ display: flex; justify-content: space-between; gap: 8px; }
+.order-items em{ font-style: normal; opacity: .7; font-size: 12px; }
+.order-items small{ display: block; font-size: 11px; opacity: .65; }
+.order-items span:last-child{ white-space: nowrap; }
+.confirm-body{ display: flex; flex-direction: column; gap: 8px; font-size: 14px; margin-bottom: 12px; }
+.confirm-body p{ margin: 0; }
+.confirm-lead{ font-size: 17px; font-weight: 700; color: #b03a9f; }
+#confirm-dialog > .add-to-cart{ margin-top: 0; }
+
+/* Account */
+.auth-area{ width: 100%; max-width: 420px; margin: 0 auto; }
+.auth-form{ display: flex; flex-direction: column; min-width: 0; }
+.auth-form h3{ margin: 0 0 4px; font-size: 15px; }
+.auth-form .add-to-cart{ margin-top: 12px; }
+.auth-switch{ margin: 10px 0 0; font-size: 12px; text-align: center; }
+.profile-line{ margin: 0 0 6px; font-size: 14px; }
+.profile-shipping{ margin: 4px 0 10px; font-size: 13px; white-space: pre-line; }
+#profile-area h3{ margin: 12px 0 4px; font-size: 15px; }
+.orders-list{ display: flex; flex-direction: column; gap: 10px; }
+.order-card{ padding: 10px; border: 2px solid #f3d3f0; border-radius: 14px; }
+.order-card header{
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 4px;
+}
+.order-status{
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #f6c9f2;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.order-meta{ margin: 0 0 6px; font-size: 12px; opacity: .75; }
+
+[hidden]{ display: none !important; }
+body.auth-locked{ overflow: hidden; }
+body.auth-locked .store-frame{ visibility: hidden; }
+.sr-only{
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Clear keyboard focus ring on all controls */
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, [tabindex="0"]:focus-visible{
+  outline: 3px solid #b03a9f;
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px){
+  .sidebar-logo{ flex-direction: row; gap: 6px; }
+  .sidebar-logo-img{ width: 40px; height: 40px; }
+}
+
+@media (max-width: 700px){
+  .detail-body, .cart-layout, .checkout-grid{ grid-template-columns: 1fr; }
+  .dialog-head h2{ font-size: 18px; }
+}
+
+/* ============================================================
+   8. PINNED PRODUCTS, PROFILE PICTURE, SMALL ANIMATIONS
+   ============================================================ */
+
+/* Pinned products page (dialog) */
+.pinned-dialog{ width: min(540px, calc(100vw - 24px)); }
+.pinned-list{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 55dvh;
+  overflow-y: auto;
+}
+.pinned-row{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  border: 2px solid #f3d3f0;
+  border-radius: 14px;
+  animation: fade-up .2s ease;
+}
+.pinned-open{
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.pinned-open:hover strong{ color: #b03a9f; }
+.pinned-open img{
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: transparent;
+  display: block;
+}
+.pinned-open span{
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.pinned-open strong{
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+.pinned-open small{
+  font-size: 12px;
+  font-weight: 700;
+  color: #b03a9f;
+  font-variant-numeric: tabular-nums;
+}
+.pinned-row .link-btn{ flex: 0 0 auto; }
+
+/* Profile button text under the avatar */
+#profile-label{
+  max-width: 100%;
+  text-align: center;
+  line-height: 1.15;
+}
+
+/* Profile page header with the big avatar */
+.profile-head{
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 10px;
+}
+.profile-avatar-btn{
+  position: relative;
+  flex: 0 0 auto;
+  width: 84px;
+  height: 84px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  cursor: pointer;
+}
+.profile-avatar-large{
+  width: 84px;
+  height: 84px;
+  border: var(--line);
+  border-radius: 50%;
+  object-fit: cover;
+  background: #fdf1fc;
+  display: block;
+}
+.profile-avatar-btn:hover .profile-avatar-large{ box-shadow: 0 0 0 3px #ffe0fa; }
+.profile-avatar-edit{
+  position: absolute;
+  right: -2px;
+  bottom: -2px;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #d98bd8;
+  color: #fff;
+  font-size: 13px;
+  line-height: 1;
+}
+.profile-avatar-btn:hover .profile-avatar-edit{ background: #c277c1; }
+.profile-head .profile-line{ margin: 0; }
+.profile-email{ margin: 2px 0 0; font-size: 13px; opacity: .75; overflow-wrap: anywhere; }
+
+/* Profile picture picker pop-up */
+.avatar-dialog{ width: min(460px, calc(100vw - 24px)); }
+.avatar-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(82px, 1fr));
+  gap: 12px;
+}
+.avatar-option{
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border: 2px solid #f3d3f0;
+  border-radius: 50%;
+  background: #fdf1fc;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+.avatar-option:hover{
+  transform: translateY(-2px);
+  border-color: var(--pink-line);
+  box-shadow: 0 6px 12px rgba(217,139,216,.3);
+}
+.avatar-option img{ width: 100%; height: 100%; object-fit: cover; display: block; }
+.avatar-option.is-active{ border-color: #b03a9f; box-shadow: 0 0 0 3px #f6c9f2; }
+.avatar-preview-wrap{ display: flex; justify-content: center; margin-bottom: 14px; }
+.avatar-preview{
+  width: 116px;
+  height: 116px;
+  border: var(--line);
+  border-radius: 50%;
+  object-fit: cover;
+  background: #fdf1fc;
+  display: block;
+}
+.avatar-actions{ display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; }
+.avatar-action{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border: 2px solid #f3d3f0;
+  border-radius: 14px;
+  background: #fdf1fc;
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+.avatar-action:hover{ border-color: var(--pink-line); background: #fbe8fa; }
+.avatar-action-icon{
+  flex: 0 0 auto;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f6c9f2;
+  color: #b03a9f;
+}
+.avatar-action-icon svg{ width: 18px; height: 18px; }
+#avatar-note{ margin-top: 10px; }
+
+/* Small, light animations: only opacity and transform */
+@keyframes fade-in{ from{ opacity: 0; } to{ opacity: 1; } }
+@keyframes fade-up{ from{ opacity: 0; transform: translateY(6px); } to{ opacity: 1; transform: none; } }
+@keyframes pop-in{ from{ opacity: 0; transform: translateY(6px) scale(.97); } to{ opacity: 1; transform: none; } }
+@keyframes avatar-pop{ 0%{ transform: scale(.86); } 60%{ transform: scale(1.06); } 100%{ transform: scale(1); } }
+
+.product-card{ animation: fade-up .22s ease; }
+.cart-line{ animation: fade-up .2s ease; }
+.order-card{ animation: fade-up .22s ease; }
+.panel-dialog[open]{ animation: pop-in .18s ease-out; }
+.panel-dialog[open]::backdrop{ animation: fade-in .18s ease-out; }
+.stock-badge{ transition: background-color .2s ease, color .2s ease; }
+.product-box.is-updated .selected-image,
+.product-box.is-updated .selected-info,
+.product-box.is-updated .selected-row{ animation: fade-up .22s ease; }
+.selected-image, .selected-info, .selected-row{ transition: opacity .2s ease; }
+.profile-avatar-large.is-pop{ animation: avatar-pop .28s ease; }
+.limit-note{ transition: opacity .2s ease; }
+
+@media (prefers-reduced-motion: reduce){
+  *, *::before, *::after{
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Server status line under the header */
+.api-status{
+  flex: 0 0 auto;
+  text-align: center;
+  padding: 4px 10px;
+  border: 2px solid #f3d3f0;
+  border-radius: 12px;
+  background: #fdf1fc;
+  animation: fade-in .2s ease both;
+}
+
+/* Messages in the account dialog */
+#auth-note{ margin-bottom: 8px; }
+.order-cancel{ margin-top: 8px; }
+
+@media (max-width: 900px){
+  .pinned-list{ max-height: 50dvh; }
+}

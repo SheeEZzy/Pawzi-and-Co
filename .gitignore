@@ -1,0 +1,10 @@
+# Personal data (accounts and orders stay on your computer)
+data/accounts.json
+data/orders.json
+data/*.tmp
+
+# Local tool folders
+.vscode/
+.freebuff/
+.cloud-attachments/
+desktop.ini

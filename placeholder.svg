@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" role="img" aria-label="No photo">
+  <rect width="150" height="150" fill="#fdf1fc"/>
+  <circle cx="75" cy="60" r="24" fill="#f6c9f2"/>
+  <text x="75" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#b03a9f">no photo</text>
+</svg>

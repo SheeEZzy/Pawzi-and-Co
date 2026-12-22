@@ -1,0 +1,13 @@
+{
+  "name": "petmart",
+  "version": "1.0.0",
+  "description": "PetMart pet store web app",
+  "main": "server.js",
+  "scripts": {
+    "prestart": "node free-port.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

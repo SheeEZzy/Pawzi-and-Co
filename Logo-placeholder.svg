@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect x="4" y="4" width="112" height="112" rx="26" fill="#fdf1fc" stroke="#d98bd8" stroke-width="4"/>
+  <circle cx="60" cy="42" r="12" fill="#b03a9f"/>
+  <circle cx="38" cy="50" r="8" fill="#b03a9f"/>
+  <circle cx="82" cy="50" r="8" fill="#b03a9f"/>
+  <path d="M42 76c6-10 30-10 36 0-2 12-34 12-36 0z" fill="#b03a9f"/>
+  <text x="60" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#b03a9f">LOGO</text>
+</svg>

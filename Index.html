@@ -1,0 +1,1981 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pawzi & Co. Pet Stores E-Commerce</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="auth-locked">
+
+  <div class="store-frame">
+
+    <!--------------------| :: LEFT SIDEBAR :: |-------------------->
+    <aside class="sidebar">
+      <!-- Logo at the top. Replace Logo-placeholder.svg with your real logo image later. -->
+      <div class="sidebar-logo">
+        <img class="sidebar-logo-img" src="Logo.webp" alt="Pawzi & Co. Logo">
+      </div>
+      <div class="sidebar-line"></div>
+
+      <!-- Each icon has a data-view name. It must match a product view below -->
+      <nav class="animal-list">
+        <button class="animal-btn is-active" type="button" data-view="dog" aria-label="Show dog products">
+          <img class="animal-icon" src="Hala-dawg-icon.jpg" alt="Dog">
+          <span class="animal-name">Dogs</span>
+        </button>
+        <button class="animal-btn" type="button" data-view="cat" aria-label="Show cat products">
+          <img class="animal-icon" src="Cat-icon.jpg" alt="Cat">
+          <span class="animal-name">Cats</span>
+        </button>
+        <button class="animal-btn" type="button" data-view="rabbit" aria-label="Show rabbit products">
+          <img class="animal-icon" src="rabbit-icon.jpg" alt="Rabbit">
+          <span class="animal-name">Rabbits</span>
+        </button>
+        <button class="animal-btn" type="button" data-view="horse" aria-label="Show horse products">
+          <img class="animal-icon" src="Horse-icon.jpg" alt="Horse">
+          <span class="animal-name">Horses</span>
+        </button>
+      </nav>
+
+      <!-- Line above the profile, then profile at the bottom -->
+      <div class="sidebar-line bottom"></div>
+      <button class="profile" id="profile-button" type="button" aria-label="Sign in or register">
+        <img class="profile-circle" id="profile-avatar" src="Pfp-placeholder.svg" alt="">
+        <span id="profile-label">Sign In/Register</span>
+      </button>
+
+    </aside>
+
+    <!--------------------| :: MAIN CONTENT :: |-------------------->
+    <div class="shell">
+
+      <header class="header">
+        <label class="sr-only" for="search-input">Search Products</label>
+        <input class="search-bar" id="search-input" type="search" placeholder="Find what's best for your buddy"
+               autocomplete="off">
+        <span class="header-title">Use code 4MYBUDDY to get 20% off your first order!</span>
+
+        <!-- Filters button (tablet and phone only): opens and closes the right sidebar -->
+        <button class="filter-btn" id="filter-button" type="button" aria-label="Show filters and product box"
+                aria-expanded="false" aria-controls="right-sidebar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 5h18l-7 8v6l-4 2v-8z"></path>
+          </svg>
+        </button>
+
+        <!-- Pinned products page -->
+        <button class="pinned-btn" id="pinned-button" type="button" aria-label="Open pinned products">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M16 9V4h1c.55 0 1-.45 1-1s-.45-1-1-1H7c-.55 0-1 .45-1 1s.45 1 1 1h1v5c0 1.66-1.34 3-3 3v2h5.97v7l1 1 1-1v-7H19v-2c-1.66 0-3-1.34-3-3z"></path>
+          </svg>
+        </button>
+
+        <!-- Add to cart icon with a number of items -->
+        <button class="cart-btn" id="cart-button" type="button" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"></path>
+          </svg>
+          <span class="cart-count">0</span>
+        </button>
+
+      </header>
+
+      <!-- Shows when the store server cannot be reached -->
+      <p class="limit-note api-status" id="api-status" role="status" hidden></p>
+
+      <main class="content">
+
+        <div class="products-panel">
+          <p class="empty-message">No products in this category yet.</p>
+
+        <!-- |:::::::::::::::::::: DOGS :::::::::::::::::::: | -->
+        <div class="animal-type is-active" data-view="dog">
+          <div class="content-row">
+            <section class="main-content">
+
+              <!-- ::::::: HERO BANNER (DOG DESIGN) :::::: -->
+              <div class="hero-banner hero-dog">
+                <!-- Brand name and motto fill the free space above the banner, left of the character -->
+                <div class="hero-brand">
+                  <strong>Pawzi & Co.</strong>
+                  <span>Your partner in pet care</span>
+                </div>
+                <img class="hero-img" src="Dawgs!.webp" alt="Dogs banner">
+                <!-- Cut-out character in front of the banner. Her head goes above the box. -->
+                <img class="hero-character" src="Korone.png" alt="Korone Inugami">
+              </div>
+              <!-- ::::::: END HERO BANNER ::::::: -->
+
+              <!------| FOOD & TREATS |------>
+              <div class="filter" data-view="food">
+                <h3>Food & Treats</h3>
+                <div class="product-card">
+                  <img class="product-image" src="D_Food_1.webp" alt="Dog Food 1">
+                  <h3>Pedigree adult beef and vegetables 20kg</h3>
+                  <p>₱2,799.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_Food_2.webp" alt="Dog Food 2">
+                  <h3>Pedigree dog treats mega box rodeo duos & jumbone 780g</h3>
+                  <p>₱1,499.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_Food_3.webp" alt="Dog Food 3">
+                  <h3>Pet Plus doggie biscuits 250g</h3>
+                  <p>₱299.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+              <div class="product-card">
+                  <img class="product-image" src="D_Food_4.webp" alt="Dog Food 4">
+                  <h3>Monge Fresh pate with chunkies lamb 100g</h3>
+                  <p>₱135.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+              <div class="product-card">
+                  <img class="product-image" src="D_Food_5.webp" alt="Dog Food 5">
+                  <h3>Pedigree Rodeo adult dog treats chicken sticks 123g </h3>
+                  <p>₱399.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+              <div class="product-card">
+                  <img class="product-image" src="D_Food_6.webp" alt="Dog Food 6">
+                  <h3>Jerhigh gold sliced chicken jerky 50g</h3>
+                  <p>₱139.00</p>
+                  <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                </div>
+
+              <div class="product-card">
+                  <img class="product-image" src="D_Food_7.webp" alt="Dog Food 7">
+                  <h3>Mr bandit sport maxi chicken training treats 500g</h3>
+                  <p>₱369.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| TOYS & ENRICHMENT |------>
+              <div class="filter" data-view="toys">
+                <h3>Toys & Enrichment</h3>
+                <div class="product-card">
+                  <img class="product-image" src="D_toys_1.webp" alt="Dog Toy 1">
+                  <h3>Durable rubber football toy</h3>
+                  <p>₱145.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_toys_2.webp" alt="Dog Toy 2">
+                  <h3>Multifunctional interactive pet puzzle game slow-feeder</h3>
+                  <p>₱1,999.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_toys_3.webp" alt="Dog Toy 3">
+                  <h3>Duck toy interactive chew plush</h3>
+                  <p>₱199.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_toys_4.webp" alt="Dog Toy 4">
+                  <h3>Interactive companion chew sausage toy</h3>
+                  <p>₱415.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_toys_5.webp" alt="Dog Toy 5">
+                  <h3>Squeaky rubber bone toy for dogs</h3>
+                  <p>₱199.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_toys_6.webp" alt="Dog Toy 6">
+                  <h3>Dog toothbrushing rubber chew toy</h3>
+                  <p>₱599.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_toys_7.webp" alt="Dog Toy 7">
+                  <h3>Sounding toy rubber ball</h3>
+                  <p>₱110.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| BEDS & HOUSING |------>
+              <div class="filter" data-view="housing">
+                <h3>Beds & Housing</h3>
+                <div class="product-card">
+                  <img class="product-image" src="D_Bed_1.webp" alt="Dog Bed 1">
+                  <h3>Hipilife dog yurt kennel</h3>
+                  <p>₱2,589.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_Bed_2.webp" alt="Dog Bed 2">
+                  <h3>Heavy duty large metal dog cage with wheels</h3>
+                  <p>₱3,599.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_Bed_3.webp" alt="Dog Bed 3">
+                  <h3>Plush rectangular dog cushion</h3>
+                  <p>₱850.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_Bed_4.webp" alt="Dog Bed 4">
+                  <h3>Waterproof outdoor sleeping foldable bed home</h3>
+                  <p>₱739.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_Bed_5.webp" alt="Dog Bed 5">
+                  <h3>Foldable large elevated dog bed breathable comfortable washable mesh</h3>
+                  <p>₱1,169.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_Bed_6.webp" alt="Dog Bed 6">
+                  <h3>Outdoor waterproof pet tent bed</h3>
+                  <p>₱1,299.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_Bed_7.webp" alt="Dog Bed 7">
+                  <h3>Indoor/outdoor versatile pet cooling mat</h3>
+                  <p>₱229.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| GROOMING & HYGIENE |------>
+              <div class="filter" data-view="grooming">
+                <h3>Grooming & Hygiene</h3>
+                <div class="product-card">
+                  <img class="product-image" src="D_groom_1.webp" alt="Dog Grooming 1">
+                  <h3>Stainless steel dog grooming brush</h3>
+                  <p>₱199.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_groom_2.webp" alt="Dog Grooming 2">
+                  <h3>4 - in - 1 electric grooming set</h3>
+                  <p>₱1,099.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_groom_3.webp" alt="Dog Grooming 3">
+                  <h3>Grooming scissors kit for dogs</h3>
+                  <p>₱167.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_groom_4.webp" alt="Dog Grooming 4">
+                  <h3>Hammock fixed noose restraint bag</h3>
+                  <p>₱329.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_groom_5.webp" alt="Dog Grooming 5">
+                  <h3>Foldable dog grooming stand mesh support</h3>
+                  <p>₱746.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_groom_6.webp" alt="Dog Grooming 6">
+                  <h3>Stainless steel pet nail clippers</h3>
+                  <p>₱169.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_groom_7.webp" alt="Dog Grooming 7">
+                  <h3>Bath comb shampoo massage brush</h3>
+                  <p>₱188.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| HEALTH & WELLNESS |------>
+              <div class="filter" data-view="health">
+                <h3>Health & Wellness</h3>
+                <div class="product-card">
+                  <img class="product-image" src="D_health_1.webp" alt="Dog Health 1">
+                  <h3>Tovitar allergy support bites for dog</h3>
+                  <p>₱339.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_health_2.webp" alt="Dog Health 2">
+                  <h3>Tovitar probiotics soft chew</h3>
+                  <p>₱300.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_health_3.webp" alt="Dog Health 3">
+                  <h3>Poainta dog skin immune tablet allergy relief boost vitamin</h3>
+                  <p>₱379.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_health_4.webp" alt="Dog Health 4">
+                  <h3>Poainta dewormer fenbendazole tablet</h3>
+                  <p>₱158.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_health_5.webp" alt="Dog Health 5">
+                  <h3>Biogenta eye drops with antibacterial formula</h3>
+                  <p>₱499.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_health_6.webp" alt="Dog Health 6">
+                  <h3>BronchoAid 60ml</h3>
+                  <p>₱188.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_health_7.webp" alt="Dog Health 7">
+                  <h3>Flea and tick remover killer spray</h3>
+                  <p>₱369.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| WALKING or TRAINING GEAR |------>
+              <div class="filter" data-view="gear">
+                <h3>Walking or Training Gear</h3>
+                <div class="product-card">
+                  <img class="product-image" src="D_walking_1.webp" alt="Dog Gear 1">
+                  <h3>Petwell no-pull dog harness</h3>
+                  <p>₱623.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_walking_2.webp" alt="Dog Gear 2">
+                  <h3>Hipipet whole body lift harness set breathable bag for outdoor </h3>
+                  <p>₱1,589.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_walking_3.webp" alt="Dog Gear 3">
+                  <h3>Outdoor anti slip shoes paw protector adjustable suspender</h3>
+                  <p>₱435.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_walking_4.webp" alt="Dog Gear 4">
+                  <h3>Hands-free dog leash - adjustable bungee leash for outdoor</h3>
+                  <p>₱770.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_walking_5.webp" alt="Dog Gear 5">
+                  <h3>Pet dog agility training set</h3>
+                  <p>₱3,889.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_walking_6.webp" alt="Dog Gear 6">
+                  <h3>Adjustable lightweight dog wheelchair</h3>
+                  <p>₱1,799.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_walking_7.webp" alt="Dog Gear 7">
+                  <h3>Tactical adjustable dog collar and rope set</h3>
+                  <p>₱499.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| FOODWARE |------>
+              <div class="filter" data-view="foodware">
+                <h3>Foodware</h3>
+                <div class="product-card">
+                  <img class="product-image" src="D_foodware_1.webp" alt="Dog Foodware 1">
+                  <h3>Buy 1 take 1 stainless durable dog bowl</h3>
+                  <p>₱199.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_foodware_2.webp" alt="Dog Foodware 2">
+                  <h3>Hanging stainless steel bowl </h3>
+                  <p>₱239.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_foodware_3.webp" alt="Dog Foodware 3">
+                  <h3>Adjustable height dog feeder double bowl</h3>
+                  <p>₱679.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_foodware_4.webp" alt="Dog Foodware 4">
+                  <h3>2 - in - 1 feeder bowl with water</h3>
+                  <p>₱320.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_foodware_5.webp" alt="Dog Foodware 5">
+                  <h3>Chewy and co slow feeder bowl</h3>
+                  <p>₱167.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_foodware_6.webp" alt="Dog Foodware 6">
+                  <h3>Silicon portable food bow</h3>
+                  <p>₱234.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="D_foodware_7.webp" alt="Dog Foodware 7">
+                  <h3>Spill proof non-slip inclined bowl</h3>
+                  <p>₱190.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- |:::::::::::::::::::: CATS :::::::::::::::::::: | -->
+        <div class="animal-type" data-view="cat">
+          <div class="content-row">
+            <section class="main-content">
+
+              <!-- ::::::: HERO BANNER (CAT DESIGN) :::::::
+                   Copy this block for a new design. Use a new design class
+                   like "hero-cat" (see HERO BANNER DESIGNS in styles.css). -->
+              <div class="hero-banner hero-cat">
+                <!-- Brand name and motto fill the free space above the banner, left of the character -->
+                <div class="hero-brand">
+                  <strong>Pawzi & Co.</strong>
+                  <span>Your partner in pet care</span>
+                </div>
+                <img class="hero-img" src="Cats!.webp" alt="Cat banner">
+                <!-- Cut-out character in front of the banner. Her head goes above the box. -->
+                <img class="hero-character" src="Cats-character.png" alt="Koyori">
+              </div>
+              <!-- ::::::: END HERO BANNER ::::::: -->
+
+              <!------| FOOD & TREATS |------>
+              <div class="filter" data-view="food">
+                <h3>Food & Treats</h3>
+                <div class="product-card">
+                  <img class="product-image" src="C_food_1.webp" alt="Cat Food 1">
+                  <h3>Purrcey Cat Premium All Life Stages Tuna (1.5kg)</h3>
+                  <p>₱215.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_food_2.webp" alt="Cat Food 2">
+                  <h3>Soulistic Moist & Tender Tuna & Beef Wet Cat Food</h3>
+                  <p>₱1,799.20</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_food_3.webp" alt="Cat Food 3">
+                  <h3>M-PETS Crunchy Bites Tuna Cat Treats (60g)</h3>
+                  <p>₱90.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+              <div class="product-card">
+                  <img class="product-image" src="C_food_4.webp" alt="Cat Food 4">
+                  <h3>Whimzees by Wellness Brushzees XS Dental Treats (48 count)</h3>
+                  <p>₱ 3,548.91</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+              <div class="product-card">
+                  <img class="product-image" src="C_food_5.webp" alt="Cat Food 5">
+                  <h3>Cat Sushi Ancient Grain Cat Treats — Umami Millet & Beef (2 oz)</h3>
+                  <p>₱350.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+              <div class="product-card">
+                  <img class="product-image" src="C_food_6.webp" alt="Cat Food 6">
+                  <h3>PetAg Milk Replacer Plus for Kittens (10.5 oz / 300g)</h3>
+                  <p>₱2,899.70</p>
+                  <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                </div>
+
+              <div class="product-card">
+                  <img class="product-image" src="C_food_7.webp" alt="Cat Food 7">
+                  <h3>Powercat Cat Food Oceantuna 0.5 kgs</h3>
+                  <p>₱365.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| TOYS & ENRICHMENT |------>
+              <div class="filter" data-view="toys">
+                <h3>Toys & Enrichment</h3>
+                <div class="product-card">
+                  <img class="product-image" src="C_toy_1.webp" alt="Cat Toy 1">
+                  <h3>Cat Kitten Teaser Plush Wand with Bell Pet Toy</h3>
+                  <p>₱25.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_toy_2.webp" alt="Cat Toy 2">
+                  <h3>Petstages Catnip Chew Mice</h3>
+                  <p>₱250.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_toy_3.webp" alt="Cat Toy 3">
+                  <h3>Trixie Scratcher 62cm Black</h3>
+                  <p>₱1,992.59</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_toy_4.webp" alt="Cat Toy 4">
+                  <h3>UTSÅDD play tunnel for cat</h3>
+                  <p>₱359.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_toy_5.webp" alt="Cat Toy 5">
+                  <h3>YVE LIFE Automatic motion activate laser Cat toy</h3>
+                  <p>₱2,100.09</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_toy_6.webp" alt="Cat Toy 6">
+                  <h3>Interactive Cat Toy Ball with Feather Detail for Indoor Cats</h3>
+                  <p>₱30.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_toy_7.webp" alt="Cat Toy 7">
+                  <h3>Catstages Nina Ottoson Buggin’ Out Puzzle & play cat</h3>
+                  <p>₱985.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| BEDS & HOUSING |------>
+              <div class="filter" data-view="housing">
+                <h3>Beds & Housing</h3>
+                <div class="product-card">
+                  <img class="product-image" src="C_bed_1.webp" alt="Cat Bed 1">
+                  <h3>Catsatges Purrfect Petals Cat Bed</h3>
+                  <p>₱2,589.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_bed_2.webp" alt="Cat Bed 2">
+                  <h3>Wooden Cat Tree Tower with Space Capsule</h3>
+                  <p>₱2,854.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_bed_3.webp" alt="Cat Bed 3">
+                  <h3>WagCave Cat Cave Bed</h3>
+                  <p>₱2,099.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_bed_4.webp" alt="Cat Bed 4">
+                  <h3>Petplay Warm & Cozy cat window perch</h3>
+                  <p>₱509.15</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_bed_5.webp" alt="Cat Bed 5">
+                  <h3>Teeker Large Cardboard Pet Cat Scratcher House</h3>
+                  <p>₱599.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_bed_6.webp" alt="Cat Bed 6">
+                  <h3>Petmate Litter Dome Cleanup Pearl </h3>
+                  <p>₱3,914.14</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_bed_7.webp" alt="Cat Bed 7">
+                  <h3>Aspen Pet Self Warming Bed</h3>
+                  <p>₱2,620.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| GROOMING & HYGIENE |------>
+              <div class="filter" data-view="grooming">
+                <h3>Grooming & Hygiene</h3>
+                <div class="product-card">
+                  <img class="product-image" src="C_groom_1.webp" alt="Cat Grooming 1">
+                  <h3>JW Pet Gripsoft Cat Slicker Brush</h3>
+                  <p>₱1,358.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_groom_2.webp" alt="Cat Grooming 2">
+                  <h3>Nunbell Black & Green Pet Nail Clipper</h3>
+                  <p>₱111.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_groom_3.webp" alt="Cat Grooming 3">
+                  <h3>Vet’s Best Waterless Cat Bath No Rinse waterless dry Shampoo for Cats</h3>
+                  <p>₱656.26</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_groom_4.webp" alt="Cat Grooming 4">
+                  <h3>Van Ness litter scoop regular</h3>
+                  <p>₱180.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_groom_5.webp" alt="Cat Grooming 5">
+                  <h3>Kit Cat soya clump soybean litter</h3>
+                  <p>₱327.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_groom_6.webp" alt="Cat Grooming 6">
+                  <h3>Pet Soft Pet Wipes</h3>
+                  <p>₱85.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_groom_7.webp" alt="Cat Grooming 7">
+                  <h3>Cat Brush for Deshedding Long & Short Hair</h3>
+                  <p>₱1,199.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| HEALTH & WELLNESS |------>
+              <div class="filter" data-view="health">
+                <h3>Health & Wellness</h3>
+                <div class="product-card">
+                  <img class="product-image" src="C_health_1.webp" alt="Cat Health 1">
+                  <h3>NutriVet Hairball Paw Gel for cats salmon 3oz</h3>
+                  <p>₱959.92</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_health_2.webp" alt="Cat Health 2">
+                  <h3>Tomlyn Laxatone Hairball Remedy Gel</h3>
+                  <p>₱1,499.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_health_3.webp" alt="Cat Health 3">
+                  <h3>NANOVET Pet hairball remedy gel for cats 125g</h3>
+                  <p>₱519.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_health_4.webp" alt="Cat Health 4">
+                  <h3>Comfort Zone Multi-cat Diffuser kit</h3>
+                  <p>₱2,519.58</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_health_5.webp" alt="Cat Health 5">
+                  <h3>Cat Calming Diffuser plug-in Pheromone Relaxant for Cats</h3>
+                  <p>₱229.50</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_health_6.webp" alt="Cat Health 6">
+                  <h3>Frontline Spot On for cats</h3>
+                  <p>₱1,788.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_health_7.webp" alt="Cat Health 7">
+                  <h3>Advocate Flea & Tick Spot On for small cats (3 Pipettes)</h3>
+                  <p>₱1,469.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| WALKING or TRAINING GEAR |------>
+              <div class="filter" data-view="gear">
+                <h3>Walking or Training Gear</h3>
+                <div class="product-card">
+                  <img class="product-image" src="C_gear_1.webp" alt="Cat Gear 1">
+                  <h3>Zee.Cat Swell Cat Harness + Leash Set</h3>
+                  <p>₱693.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_gear_2.webp" alt="Cat Gear 2">
+                  <h3>Pawpycup Canvas Cat Backpack Carrier</h3>
+                  <p>₱2,299.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_gear_3.webp" alt="Cat Gear 3">
+                  <h3>Outdoor Bengal Cat Clicker training kit</h3>
+                  <p>₱2,000.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_gear_4.webp" alt="Cat Gear 4">
+                  <h3>BirdsBeSafe Full Strech Breakaway Cat Collar + Bellr</h3>
+                  <p>₱820.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_gear_5.webp" alt="Cat Gear 5">
+                  <h3>Tractive GPS Tracker for Cats 6 Mini</h3>
+                  <p>₱5,479.63</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_gear_6.webp" alt="Cat Gear 6">
+                  <h3>PawsWalk Rapid Absorption Pee Training Pads</h3>
+                  <p>₱220.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_gear_7.webp" alt="Cat Gear 7">
+                  <h3>Doogo Foldable Pet Stroller</h3>
+                  <p>₱889.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| FOODWARE |------>
+              <div class="filter" data-view="foodware">
+                <h3>Foodware</h3>
+                <div class="product-card">
+                  <img class="product-image" src="C_foodware_1.webp" alt="Cat Foodware 1">
+                  <h3>Trixie Ceramic Bowl for Cats 300 ml/12cm</h3>
+                  <p>₱265.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_foodware_2.webp" alt="Cat Foodware 2">
+                  <h3>PetSafe Drinkwell 360 Stainless Steel Pet Fountain</h3>
+                  <p>₱4,568.25</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_foodware_3.webp" alt="Cat Foodware 3">
+                  <h3>DAIMARU Smart Pet Feeder</h3>
+                  <p>₱679.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_foodware_4.webp" alt="Cat Foodware 4">
+                  <h3>Petstages Cat Bowl Fun feeder</h3>
+                  <p>₱425.28</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_foodware_5.webp" alt="Cat Foodware 5">
+                  <h3>Elevated Stainless Steel Cat Bowl Stand with 15 Degree Tilt</h3>
+                  <p>₱140.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_foodware_6.webp" alt="Cat Foodware 6">
+                  <h3>2.3L Airtight Pet Food Storage Container with Measuring Cup</h3>
+                  <p>₱169.45</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="C_foodware_7.webp" alt="Cat Foodware 7">
+                  <h3>Messy Cat Reversible Silicone Lick & Feed Mat</h3>
+                  <p>₱599.83</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+            </section>
+
+
+          </div>
+        </div>
+
+        <!-- |:::::::::::::::::::: RABBITS :::::::::::::::::::: | -->
+        <div class="animal-type" data-view="rabbit">
+          <div class="content-row">
+            <section class="main-content">
+
+              <!-- ::::::: HERO BANNER ::::::: -->
+              <div class="hero-banner">
+                <!-- Brand name and motto fill the free space above the banner, left of the character -->
+                <div class="hero-brand">
+                  <strong>Pawzi & Co.</strong>
+                  <span>Your partner in pet care</span>
+                </div>
+                <img class="hero-img" src="Rabbits!.webp" alt="Rabbits banner">
+
+                <!-- Character in front of the banner. Her head goes above the box. -->
+                <img class="hero-character" src="Rabbits-character.png" alt="Usada Pekora">
+              </div>
+              <!-- ::::::: END HERO BANNER ::::::: -->
+
+              <!------| FOOD & TREATS |------>
+              <div class="filter" data-view="food">
+                <h3>Food & Treats</h3>
+                <div class="product-card">
+                  <img class="product-image" src="R_Food_1.webp" alt="RabbitFood 1">
+                  <h3>Supreme Science Selective House Rabbit Food</h3>
+                  <p>₱2,399.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Food_2.webp" alt="Rabbit Food 2">
+                  <h3>Sherwood Pet health Adult Rabbit Food - Measured Timothy Pellet</h3>
+                  <p>₱2,305.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Food_3.webp" alt="Rabbit Food 3">
+                  <h3>Oxbow Essentials Senior Rabbit Food</h3>
+                  <p>₱750.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+              <div class="product-card">
+                  <img class="product-image" src="R_Food_4.webp" alt="Rabbit Food 4">
+                  <h3>Liah’s Timothy Hay-based Rabbit Diet</h3>
+                  <p>₱510.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+              <div class="product-card">
+                  <img class="product-image" src="R_Food_5.webp" alt="Rabbit Food 5">
+                  <h3>Fulikai F083 Formula for Adult Rabbits</h3>
+                  <p>₱199.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+              <div class="product-card">
+                  <img class="product-image" src="R_Food_6.webp" alt="Rabbit Food 6">
+                  <h3>Josantry Pasture Fiber Food (CST204) Grass Fiber Rabbit Feed</h3>
+                  <p>₱362.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+              <div class="product-card">
+                  <img class="product-image" src="R_Food_7.webp" alt="Rabbit Food 7">
+                  <h3>Burgress Excel Rabbit Nuggets</h3>
+                  <p>₱893.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| TOYS & ENRICHMENT |------>
+              <div class="filter" data-view="toys">
+                <h3>Toys & Enrichment</h3>
+                <div class="product-card">
+                  <img class="product-image" src="R_Toy_1.webp" alt="Rabbit Toy 1">
+                  <h3>Oxbow Enriched Life Apple Stick Bouquet</h3>
+                  <p>₱499.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Toy_2.webp" alt="Rabbit Toy 2">
+                  <h3>Oxbow Enriched Life Timothy Flowers</h3>
+                  <p>₱332.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Toy_3.webp" alt="Rabbit Toy 3">
+                  <h3>4-in-1 Natural Chew Toys Set</h3>
+                  <p>₱90.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Toy_4.jpeg" alt="Rabbit Toy 4">
+                  <h3>Animo Timothy Hay & Flower Chew Sticks </h3>
+                  <p>₱65.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Toy_5.webp" alt="Rabbit Toy 5">
+                  <h3>Oxbow Timothy Club Timothy Tunnel</h3>
+                  <p>₱1,480.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Toy_6.webp" alt="Rabbit Toy 6">
+                  <h3>3-way collapsible Rainbow Pet Tunnel with Hanging Ball</h3>
+                  <p>₱410.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Toy_7.webp" alt="Rabbit Toy 7">
+                  <h3>Oxbow Enriched Life Roll Arounds</h3>
+                  <p>₱410.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| BEDS & HOUSING |------>
+              <div class="filter" data-view="housing">
+                <h3>Beds & Housing</h3>
+                <div class="product-card">
+                  <img class="product-image" src="R_Bed_1.webp" alt="Rabbit Bed 1">
+                  <h3>Ferplast Casita 120 Rabbit & Guinea Pig Cage</h3>
+                  <p>₱7,179.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Bed_2.webp" alt="Rabbit Bed 2">
+                  <h3>Daytona R1 / R2 Rabbit & Guinea Pig cage</h3>
+                  <p>₱2,369.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Bed_3.webp" alt="Rabbit Bed 3">
+                  <h3>2-story Wooden Rabbit hutch on wheels</h3>
+                  <p>₱9,718.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Bed_4.webp" alt="Rabbit Bed 4">
+                  <h3>Solid Wood Outdoor Pet Villa / Rabbit Hutch with Straw roof </h3>
+                  <p>₱8,129.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Bed_5.webp" alt="Rabbit Bed 5">
+                  <h3>Extra Large Wooden Rabbit Castle Hideout with Ramp & Hay feeder</h3>
+                  <p>₱4,899.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Bed_6.webp" alt="Rabbit Bed 6">
+                  <h3>Histotree Woven Natural Grass Rabbit / House Hideout</h3>
+                  <p>₱499.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Bed_7.webp" alt="Rabbit Bed 7">
+                  <h3>Hilabee Woven Rattan / Bamboo Pet cooling Mat</h3>
+                  <p>₱329.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| GROOMING & HYGIENE |------>
+              <div class="filter" data-view="grooming">
+                <h3>Grooming & Hygiene</h3>
+                <div class="product-card">
+                  <img class="product-image" src="R_Groom_1.webp" alt="Rabbit Grooming 1">
+                  <h3>Crafterlife Small Animal Pet Grooming Kit Pet Shredding Slicker Brush</h3>
+                  <p>₱1,599.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Groom_2.webp" alt="Rabbit Grooming 2">
+                  <h3>8Pcs VCZONE Pink Small Animal Grooming Kit with Nail Clipper Comb Brush for Rabbits</h3>
+                  <p>₱1,499.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Groom_3.webp" alt="Rabbit Grooming 3">
+                  <h3>YEGBONG Rabbit Detangling & Conditioning Spray 100ml – Strawberry Scent</h3>
+                  <p>₱310.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Groom_4.webp" alt="Rabbit Grooming 4">
+                  <h3>Bioline Shampoo for Small Animals 200ml</h3>
+                  <p>₱215.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Groom_5.webp" alt="Rabbit Grooming 5">
+                  <h3>Groomi Pet Care Groomi Tool</h3>
+                  <p>₱1,550.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Groom_6.webp" alt="Rabbit Grooming 6">
+                  <h3>GuineaDad CuddleComb Pet Brush for Dogs, Cats, Rabbits and Guinea Pigs</h3>
+                  <p>₱1,299.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_Groom_7.webp" alt="Rabbit Grooming 7">
+                  <h3>Professional Dematting Pet Comb</h3>
+                  <p>₱1,590.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| HEALTH & WELLNESS |------>
+              <div class="filter" data-view="health">
+                <h3>Health & Wellness</h3>
+                <div class="product-card">
+                  <img class="product-image" src="R_health_1.webp" alt="Rabbit Health 1">
+                  <h3>Oxbow CRITICAL CARE Herbivore (141g/454g) Recovery Food for Guinea Pigs and Rabbits</h3>
+                  <p>₱750.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_health_2.webp" alt="Rabbit Health 2">
+                  <h3>Sherwood Recovery Rabbit Emergency Kit</h3>
+                  <p>₱1,999.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_health_3.webp" alt="Rabbit Health 3">
+                  <h3>OXBOW NATURAL SCIENCE SUPPORT SUPPLEMENT Rabbit Guinea Pig Chinchilla Hamster</h3>
+                  <p>₱525.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_health_4.webp" alt="Rabbit Health 4">
+                  <h3>PetAg Benebac Plus Gel 30g Helps Digest In Dogs Cat, and Rabbits</h3>
+                  <p>₱1,205.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_health_5.webp" alt="Rabbit Health 5">
+                  <h3>Aniamor Rabbit Multivitamin Drop Vitamin A Biotin Niacinamide with Choline Cloride</h3>
+                  <p>₱349.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_health_6.webp" alt="Rabbit Health 6">
+                  <h3>Vetericyn Hydrogel Spray</h3>
+                  <p>₱1,149.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_health_7.webp" alt="Rabbit Health 7">
+                  <h3>S.O.S. All Over Healing Balm</h3>
+                  <p>₱967.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| WALKING or TRAINING GEAR |------>
+              <div class="filter" data-view="gear">
+                <h3>Walking or Training Gear</h3>
+                <div class="product-card">
+                  <img class="product-image" src="R_gear_1.webp" alt="Rabbit Gear 1">
+                  <h3>Small Pet Harness and Leash Set Bunny Adjustable Escape-Proof Soft Breathable Mesh Vest</h3>
+                  <p>₱130.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_gear_2.jpeg" alt="Rabbit Gear 2">
+                  <h3>TYJC Animal Harness Leash Set, Soft Vest Chest Strap Escape Proof Vest, Escape Proof Denim</h3>
+                  <p>₱700.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_gear_3.webp" alt="Rabbit Gear 3">
+                  <h3>BLISS Ferret Escape-Proof Harness, Plaid Adjustable Squirrel Harness Leash, Pet Anti Loss</h3>
+                  <p>₱334.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_gear_4.webp" alt="Rabbit Gear 4">
+                  <h3>Trixie Target Stick for Pet Tricks!</h3>
+                  <p>₱750.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_gear_5.webp" alt="Rabbit Gear 5">
+                  <h3>Rabbit Jump Bar, Wooden Training Jumping Hurdle | Adjustable Height Training Games for Rabbit tricks</h3>
+                  <p>₱1,459.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_gear_6.webp" alt="Rabbit Gear 6">
+                  <h3>Happy Hachi Rabbits Harness, With Elastic Lead, Adjustable Rabbit Harness And Lead Set</h3>
+                  <p>₱1,567.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_gear_7.webp" alt="Rabbit Gear 7">
+                  <h3>Hmeishop Yosoo Small Pet Harness Leash Set Rabbit and Adjustable for Rabbits</h3>
+                  <p>₱266.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| FOODWARE |------>
+              <div class="filter" data-view="foodware">
+                <h3>Foodware</h3>
+                <div class="product-card">
+                  <img class="product-image" src="R_foodware_1.webp" alt="Rabbit Foodware 1">
+                  <h3>Trixie Ceramic Bowl</h3>
+                  <p>₱667.13</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_foodware_2.webp" alt="Rabbit Foodware 2">
+                  <h3>Trixie Ceramic Bowl for Rabbits</h3>
+                  <p>₱369.81</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_foodware_3.webp" alt="Rabbit Foodware 3">
+                  <h3>Rabbit Hay Feeder/Rack Keep Grass Green & Fresh</h3>
+                  <p>₱259.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_foodware_4.webp" alt="Rabbit Foodware 4">
+                  <h3>YEW Hanging Hay Bag Large Capacity 2/3 Holes Small Animal Feeder Bag</h3>
+                  <p>₱130.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_foodware_5.webp" alt="Rabbit Foodware 5">
+                  <h3>Trixie Honey & Hopper Water Bottle</h3>
+                  <p>₱560.07</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_foodware_6.webp" alt="Rabbit Foodware 6">
+                  <h3>2-in-1 Gravity Pet Feeder & Siphon Water Dispenser 1000ML</h3>
+                  <p>₱179.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="R_foodware_7.webp" alt="Rabbit Foodware 7">
+                  <h3>Airtight Square Pet Food Storage Bin</h3>
+                  <p>₱699.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+             
+            </section>
+
+  
+          </div>
+        </div>
+
+        <!-- |:::::::::::::::::::: HORSES :::::::::::::::::::: | -->
+        <div class="animal-type" data-view="horse">
+          <div class="content-row">
+            <section class="main-content">
+
+              <!-- ::::::: HERO BANNER (HORSE DESIGN) :::::::
+                   Copy this block for a new design. Use a new design class
+                   like "hero-horse" (see HERO BANNER DESIGNS in styles.css). -->
+              <div class="hero-banner hero-horse">
+                <!-- Brand name and motto fill the free space above the banner, left of the character -->
+                <div class="hero-brand">
+                  <strong>Pawzi & Co.</strong>
+                  <span>Your partner in pet care</span>
+                </div>
+                <img class="hero-img" src="Horse!.webp" alt="Horses banner">
+                <!-- Cut-out character in front of the banner. Only her top goes above the box. -->
+                <img class="hero-character" src="Horses-character.png" alt="Fenomeno">
+              </div>
+              <!-- ::::::: END HERO BANNER ::::::: -->
+
+              <!------| FOOD & TREATS |------>
+              <div class="filter" data-view="food">
+                <h3>Food & Treats</h3>
+                <div class="product-card">
+                  <img class="product-image" src="H_food_1.webp" alt="Horse Food 1">
+                  <h3>Haylage Premium dust free hay</h3>
+                  <p>₱945.52</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_food_2.webp" alt="Horse Food 2">
+                  <h3>Red Mills Simply Natural Cubes</h3>
+                  <p>₱893.59</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_food_3.webp" alt="Horse Food 3">
+                  <h3>Johnsons Every Horse Fibre Balancer 20kg</h3>
+                  <p>₱2,167.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+              <div class="product-card">
+                  <img class="product-image" src="H_food_4.webp" alt="Horse Food 4">
+                  <h3>Baileys Light Chaff Molasses Free Horse Feed High Fibre Food</h3>
+                  <p>₱1,580.40</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+              <div class="product-card">
+                  <img class="product-image" src="H_food_5.webp" alt="Horse Food 5">
+                  <h3>Bite-Size Nuggets Horse Treats</h3>
+                  <p>₱280.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+              <div class="product-card">
+                  <img class="product-image" src="H_food_6.webp" alt="Horse Food 6">
+                  <h3>Apple Snacks Treats</h3>
+                  <p>₱353.47</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+              <div class="product-card">
+                  <img class="product-image" src="H_food_7.webp" alt="Horse Food 7">
+                  <h3>Rockies Field and Stable Horse Lick Blocks</h3>
+                  <p>₱2,499.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| TOYS & ENRICHMENT |------>
+              <div class="filter" data-view="toys">
+                <h3>Toys & Enrichment</h3>
+                <div class="product-card">
+                  <img class="product-image" src="H_toys_1.webp" alt=" Horse Toy 1">
+                  <h3>Horsemen’s Pride Jolly Ball </h3>
+                  <p>₱2,249.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_toys_2.webp" alt=" Horse Toy 2">
+                  <h3>Equine Treat Ball</h3>
+                  <p>₱1,629.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_toys_3.webp" alt=" Horse Toy 3">
+                  <h3>Horse Toy QHP</h3>
+                  <p>₱3,568.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_toys_4.webp" alt=" Horse Toy 4">
+                  <h3>Play Ball Jolly Ball 25cm With Flavour</h3>
+                  <p>₱2,239.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_toys_5.webp" alt=" Horse Toy 5">
+                  <h3>Horslyx Minix Horse Licks</h3>
+                  <p>₱1,100.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_toys_6.webp" alt=" Horse Toy 6">
+                  <h3>Likit Graze Maze Lick Mat</h3>
+                  <p>₱1,489.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_toys_7.webp" alt=" Horse Toy 7">
+                  <h3>TieDex UK Polycarbonate Indoor & Outdoor Mirror, Circular - 663-4618</h3>
+                  <p>₱25,678.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| BEDS & HOUSING |------>
+              <div class="filter" data-view="housing">
+                <h3>Beds & Housing</h3>
+                <div class="product-card">
+                  <img class="product-image" src="H_bed_1.webp" alt="Horse Bed 1">
+                  <h3>Horse Stapp Mat Rectangular Gray Stall Mat</h3>
+                  <p>₱1,490.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_bed_2.webp" alt="Horse Bed 2">
+                  <h3>Strawmax Pellet Bedding</h3>
+                  <p>₱500.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_bed_3.webp" alt="Horse Bed 3">
+                  <h3>Bedmax 18kg R&R Country</h3>
+                  <p>₱899.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_bed_4.webp" alt="Horse Bed 4">
+                  <h3>ShelterLogic 20 x 8 ft. 3-in-1 Run-in Shelter </h3>
+                  <p>₱76,999.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_bed_5.webp" alt="Horse Bed 5">
+                  <h3>Door Steel Premium Stable 4 panel Door</h3>
+                  <p>₱27,099.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_bed_6.webp" alt="Horse Bed 6">
+                  <h3>Hmeishop Adjustable Heavy Duty Polyester Horse Stall Guard</h3>
+                  <p>₱3,815.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_bed_7.webp" alt="Horse Bed 7">
+                  <h3>Portable Material Horse Stall Safety Barrier</h3>
+                  <p>₱2,008.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| GROOMING & HYGIENE |------>
+              <div class="filter" data-view="grooming">
+                <h3>Grooming & Hygiene</h3>
+                <div class="product-card">
+                  <img class="product-image" src="H_groom_1.webp" alt="Horse Grooming 1">
+                  <h3>Cameo The Finishing Touch Horse Hair Body Brush </h3>
+                  <p>₱799.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_groom_2.webp" alt="Horse Grooming 2">
+                  <h3>Cameo Meta Curry Comb</h3>
+                  <p>₱499.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_groom_3.webp" alt="Horse Grooming 3">
+                  <h3>EZI-Groom Grip Mane & Tail Brush</h3>
+                  <p>₱399.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_groom_4.webp" alt="Horse Grooming 4">
+                  <h3>Shires Hoof Pick</h3>
+                  <p>₱99.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_groom_5.webp" alt="Horse Grooming 5">
+                  <h3>Mane N Tail Original Shampoo 120ml</h3>
+                  <p>₱199.50</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_groom_6.webp" alt="Horse Grooming 6">
+                  <h3>Cameo Sweat Scraper</h3>
+                  <p>₱299.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_groom_7.webp" alt="Horse Grooming 7">
+                  <h3>Carr Day Martin Horse Care Sponge</h3>
+                  <p>₱199.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| HEALTH & WELLNESS |------>
+              <div class="filter" data-view="health">
+                <h3>Health & Wellness</h3>
+                <div class="product-card">
+                  <img class="product-image" src="H_health_1.webp" alt=" Horse Health 1">
+                  <h3>FAK037 Multi First Aid Kit</h3>
+                  <p>₱4,750.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_health_2.webp" alt=" Horse Health 2">
+                  <h3>Absorbine UltraShield EX Insecticide & Repellent</h3>
+                  <p>₱2,027.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_health_3.webp" alt=" Horse Health 3">
+                  <h3>Vetericyn Plus Antimicrobial Wound Care Spray (89ml)</h3>
+                  <p>₱1,299.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_health_4.webp" alt=" Horse Health 4">
+                  <h3>Effol Green Horse Hoof Ointment (500 mL) </h3>
+                  <p>₱960.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_health_5.webp" alt=" Horse Health 5">
+                  <h3>Ranvet Electrolyte Replacer (2kg)</h3>
+                  <p>₱589.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_health_6.webp" alt=" Horse Health 6">
+                  <h3>SmartFlex Senior Pellets</h3>
+                  <p>₱2,599.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_health_7.webp" alt=" Horse Health 7">
+                  <h3>Zimecterin Gold Horse Dewormer Paste</h3>
+                  <p>₱1,767.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| WALKING or TRAINING GEAR |------>
+              <div class="filter" data-view="gear">
+                <h3>Walking or Training Gear</h3>
+                <div class="product-card">
+                  <img class="product-image" src="H_gear_1.webp" alt=" Horse Gear 1">
+                  <h3>Kincade Soft Lunge Line with Circle Markers</h3>
+                  <p>₱3,599.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_gear_2.webp" alt=" Horse Gear 2">
+                  <h3>Shires Spiral Lunge Whip</h3>
+                  <p>₱1,025.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_gear_3.webp" alt=" Horse Gear 3">
+                  <h3>Professionals Choice Training Stick</h3>
+                  <p>₱1,899.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_gear_4.webp" alt=" Horse Gear 4">
+                  <h3>Clicker Sound Trainer for Horses</h3>
+                  <p>₱165.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_gear_5.webp" alt=" Horse Gear 5">
+                  <h3>Dressage Cones with letters PVC Horse training markers set Equestrian for Arena</h3>
+                  <p>₱2,620.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_gear_6.webp" alt=" Horse Gear 6">
+                  <h3>Kit Cavaletti Caprili + Pole</h3>
+                  <p>₱ 7,192.05</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_gear_7.webp" alt=" Horse Gear 7">
+                  <h3>NH> Horse Training Flags with telescopic flagpole set portable Horseback Riding Gear</h3>
+                  <p>₱234.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+              <!------| FOODWARE |------>
+              <div class="filter" data-view="foodware">
+                <h3>Foodware</h3>
+                <div class="product-card">
+                  <img class="product-image" src="H_foodware_1.webp" alt="Horse Foodware 1">
+                  <h3>Stubs Jumbo Bucket</h3>
+                  <p>₱3,199.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_foodware_2.webp" alt="Horse Foodware 2">
+                  <h3>Hippo-tonic Flexi Bucket</h3>
+                  <p>₱687.27</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_foodware_3.webp" alt="Horse Foodware 3">
+                  <h3>Shires Deluxe Haynet</h3>
+                  <p>₱799.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_foodware_4.webp" alt="Horse Foodware 4">
+                  <h3>Automatic Horse Waterer stainless steel trough</h3>
+                  <p>₱1,825.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_foodware_5.webp" alt="Horse Foodware 5">
+                  <h3>Shires 1024 Slow Feed Haynet</h3>
+                  <p>₱1,159.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_foodware_6.webp" alt="Horse Foodware 6">
+                  <h3>Kerbi Jerry Feed bin</h3>
+                  <p>₱1,209.00</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+
+                <div class="product-card">
+                  <img class="product-image" src="H_foodware_7.webp" alt="Horse Foodware 7">
+                  <h3>Feeder with handle and hooks</h3>
+                  <p>₱1,629.38</p>
+                  <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                </div>
+              </div>
+
+            </section>
+          </div>
+        </div>
+
+        </div><!-- end products-panel -->
+
+        <!--------------------| :: RIGHT SIDEBAR :: |-------------------->
+        <aside class="right-sidebar" id="right-sidebar" aria-label="Filters and selected product">
+          <div class="filters">
+            <button class="filter-pill is-active" type="button" data-view="all" aria-label="product-type">All</button>
+            <button class="filter-pill" type="button" data-view="gear" aria-label="product-type">Walking or Training Gear</button>
+            <button class="filter-pill" type="button" data-view="health" aria-label="product-type">Health & Wellness</button>
+            <button class="filter-pill" type="button" data-view="foodware" aria-label="product-type">Foodware</button>
+            <button class="filter-pill" type="button" data-view="food" aria-label="product-type">Food & Treats</button>
+            <button class="filter-pill" type="button" data-view="grooming" aria-label="product-type">Grooming & Hygiene</button>
+            <button class="filter-pill" type="button" data-view="toys" aria-label="product-type">Toys & Enrichment</button>
+            <button class="filter-pill" type="button" data-view="housing" aria-label="product-type">Beds & Housing</button>
+          </div>
+
+          <div class="sort-row">
+            <label for="sort-select">Sort by</label>
+            <select id="sort-select" class="sort-select">
+              <option value="default">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A to Z</option>
+              <option value="name-desc">Name: Z to A</option>
+            </select>
+          </div>
+
+          <div class="product-box">
+            <img class="selected-image" src="placeholder.svg" alt="Product photo">
+            <div class="selected-info">
+              <div>
+                <h3 class="selected-name">Choose a Product</h3>
+                <p class="selected-price">₱0.00</p>
+                <p class="stock-badge" id="box-stock"></p>
+              </div>
+              <button class="pin-btn" type="button" aria-label="Pin product" aria-pressed="false" disabled>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M16 9V4h1c.55 0 1-.45 1-1s-.45-1-1-1H7c-.55 0-1 .45-1 1s.45 1 1 1h1v5c0 1.66-1.34 3-3 3v2h5.97v7l1 1 1-1v-7H19v-2c-1.66 0-3-1.34-3-3z"></path>
+                </svg>
+              </button>
+            </div>
+            <div class="selected-row">
+              <div class="stars selected-stars" aria-label="Product rating">☆☆☆☆☆</div>
+              <!-- Quantity +/- for the chosen product -->
+              <div class="qty-control" id="box-qty" role="group" aria-label="Quantity">
+                <button type="button" data-step="-1" aria-label="Decrease quantity" disabled>−</button>
+                <span class="qty-value" id="box-qty-value">1</span>
+                <button type="button" data-step="1" aria-label="Increase quantity" disabled>+</button>
+              </div>
+            </div>
+            <p class="limit-note" id="box-note" role="status"></p>
+            <div class="box-actions">
+              <button class="link-btn" id="view-details" type="button" disabled>View details</button>
+              <button class="add-to-cart" id="add-to-cart" type="button" disabled>Add to Cart</button>
+            </div>
+          </div>
+        </aside>
+
+      </main>
+
+    </div>
+  </div>
+
+  <!--------------------| :: PRODUCT DETAIL VIEW :: |-------------------->
+  <dialog class="panel-dialog" id="detail-dialog" aria-labelledby="detail-title">
+    <div class="dialog-head">
+      <h2 id="detail-title">Product details</h2>
+      <button class="dialog-close" type="button" data-close aria-label="Close product details">✕</button>
+    </div>
+    <div class="detail-body">
+      <img class="detail-image" id="detail-image" src="placeholder.svg" alt="">
+      <div class="detail-info">
+        <p class="detail-meta" id="detail-meta"></p>
+        <h3 id="detail-name"></h3>
+        <p class="detail-price" id="detail-price"></p>
+        <p class="stock-badge" id="detail-stock"></p>
+        <label for="detail-variant">Option</label>
+        <select id="detail-variant" class="field-input"></select>
+        <p class="field-label" id="detail-qty-label">Quantity</p>
+        <div class="qty-control" role="group" aria-labelledby="detail-qty-label">
+          <button type="button" id="detail-qty-dec" aria-label="Decrease quantity">−</button>
+          <span class="qty-value" id="detail-qty-value">1</span>
+          <button type="button" id="detail-qty-inc" aria-label="Increase quantity">+</button>
+        </div>
+        <p class="detail-desc" id="detail-description"></p>
+        <p class="limit-note" id="detail-note" role="status"></p>
+        <button class="add-to-cart" id="detail-add" type="button">Add to Cart</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!--------------------| :: CART :: |-------------------->
+  <dialog class="panel-dialog" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="dialog-head">
+      <h2 id="cart-title">Your cart</h2>
+      <button class="dialog-close" type="button" data-close aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-layout">
+      <div>
+        <div class="cart-items" id="cart-items"></div>
+        <p class="empty-note" id="cart-empty">Your cart is empty. Add a product first.</p>
+      </div>
+      <div class="cart-summary">
+        <label for="promo-code">Promo code</label>
+        <div class="promo-row">
+          <input class="field-input" id="promo-code" type="text" placeholder="4MYBUDDY" autocomplete="off">
+          <button id="apply-promo" type="button">Apply</button>
+        </div>
+        <p class="limit-note" id="promo-note" role="status"></p>
+        <p class="limit-note" id="cart-note" role="status"></p>
+        <dl class="totals">
+          <div><dt>Items</dt><dd id="sum-items">0</dd></div>
+          <div><dt>Subtotal</dt><dd id="sum-subtotal">₱0.00</dd></div>
+          <div><dt>Discount</dt><dd id="sum-discount">₱0.00</dd></div>
+          <div><dt>Shipping</dt><dd id="sum-shipping">₱0.00</dd></div>
+          <div class="grand"><dt>Total</dt><dd id="sum-total">₱0.00</dd></div>
+        </dl>
+        <div class="cart-actions">
+          <button class="link-btn" id="clear-cart" type="button">Clear cart</button>
+          <button class="add-to-cart" id="go-checkout" type="button">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!--------------------| :: CHECKOUT :: |-------------------->
+  <dialog class="panel-dialog" id="checkout-dialog" aria-labelledby="checkout-title">
+    <div class="dialog-head">
+      <h2 id="checkout-title">Checkout</h2>
+      <button class="dialog-close" type="button" data-close aria-label="Close checkout">✕</button>
+    </div>
+    <form id="checkout-form" novalidate>
+      <div class="checkout-grid">
+        <div class="checkout-fields">
+          <h3>Recipient and shipping details</h3>
+          <label for="ship-name">Full name</label>
+          <input class="field-input" id="ship-name" name="name" type="text" autocomplete="name" required>
+          <p class="field-error" data-error-for="ship-name"></p>
+          <label for="ship-email">Email</label>
+          <input class="field-input" id="ship-email" name="email" type="email" autocomplete="email" required>
+          <p class="field-error" data-error-for="ship-email"></p>
+          <label for="ship-phone">Phone</label>
+          <input class="field-input" id="ship-phone" name="phone" type="tel" autocomplete="tel" placeholder="09XXXXXXXXX" required>
+          <p class="field-error" data-error-for="ship-phone"></p>
+          <label for="ship-address">Shipping address</label>
+          <textarea class="field-input" id="ship-address" name="address" rows="3" autocomplete="street-address" required></textarea>
+          <p class="field-error" data-error-for="ship-address"></p>
+          <fieldset class="radio-group">
+            <legend>Delivery method</legend>
+            <label><input type="radio" name="delivery" value="standard" checked> Standard delivery, 2 to 4 days (₱79, free over ₱1,500)</label>
+            <label><input type="radio" name="delivery" value="express"> Express delivery, 1 to 2 days (₱149)</label>
+            <label><input type="radio" name="delivery" value="pickup"> Store pickup (free)</label>
+          </fieldset>
+          <fieldset class="radio-group">
+            <legend>Payment method</legend>
+            <label><input type="radio" name="payment" value="Cash on Delivery" checked> Cash on delivery</label>
+            <label><input type="radio" name="payment" value="GCash (simulated)"> GCash (simulated)</label>
+            <label><input type="radio" name="payment" value="Card (simulated)"> Card (simulated)</label>
+          </fieldset>
+        </div>
+        <aside class="checkout-summary">
+          <h3>Order summary</h3>
+          <div id="checkout-items"></div>
+          <div id="checkout-totals"></div>
+          <p class="limit-note" id="checkout-note" role="status"></p>
+          <button class="add-to-cart" id="place-order" type="submit">Place order</button>
+        </aside>
+      </div>
+    </form>
+  </dialog>
+
+  <!--------------------| :: ORDER CONFIRMATION :: |-------------------->
+  <dialog class="panel-dialog" id="confirm-dialog" aria-labelledby="confirm-title">
+    <div class="dialog-head">
+      <h2 id="confirm-title">Order confirmed</h2>
+      <button class="dialog-close" type="button" data-close aria-label="Close confirmation">✕</button>
+    </div>
+    <div class="confirm-body" id="confirm-body"></div>
+    <button class="add-to-cart" type="button" data-close>Continue shopping</button>
+  </dialog>
+
+  <!--------------------| :: ACCOUNT AND ORDER HISTORY :: |-------------------->
+  <dialog class="panel-dialog" id="account-dialog" aria-labelledby="account-title">
+    <div class="dialog-head">
+      <h2 id="account-title">Account</h2>
+      <button class="dialog-close" type="button" data-close aria-label="Close account">✕</button>
+    </div>
+    <p class="limit-note" id="auth-note" role="status"></p>
+    <div id="auth-area" class="auth-area">
+      <form id="signin-form" class="auth-form" novalidate>
+        <h3>Sign in</h3>
+        <label for="signin-email">Email</label>
+        <input class="field-input" id="signin-email" type="email" autocomplete="email" required>
+        <p class="field-error" data-error-for="signin-email"></p>
+        <label for="signin-password">Password</label>
+        <input class="field-input" id="signin-password" type="password" autocomplete="current-password" required>
+        <p class="field-error" data-error-for="signin-password"></p>
+        <button class="add-to-cart" type="submit">Sign in</button>
+        <p class="auth-switch">No account yet? <button class="link-btn" id="show-signup" type="button">Create account</button></p>
+      </form>
+      <form id="signup-form" class="auth-form" novalidate hidden>
+        <h3>Create account</h3>
+        <label for="signup-name">Full name</label>
+        <input class="field-input" id="signup-name" type="text" autocomplete="name" required>
+        <p class="field-error" data-error-for="signup-name"></p>
+        <label for="signup-email">Email</label>
+        <input class="field-input" id="signup-email" type="email" autocomplete="email" required>
+        <p class="field-error" data-error-for="signup-email"></p>
+        <label for="signup-phone">Phone (optional)</label>
+        <input class="field-input" id="signup-phone" type="tel" autocomplete="tel">
+        <p class="field-error" data-error-for="signup-phone"></p>
+        <label for="signup-address">Shipping address (optional)</label>
+        <textarea class="field-input" id="signup-address" rows="2" autocomplete="street-address"></textarea>
+        <p class="field-error" data-error-for="signup-address"></p>
+        <label for="signup-password">Password (letters, numbers and symbols)</label>
+        <input class="field-input" id="signup-password" type="password" autocomplete="new-password" required>
+        <p class="field-error" data-error-for="signup-password"></p>
+        <label for="signup-confirm">Confirm password</label>
+        <input class="field-input" id="signup-confirm" type="password" autocomplete="new-password" required>
+        <p class="field-error" data-error-for="signup-confirm"></p>
+        <button class="add-to-cart" type="submit">Create account</button>
+        <p class="auth-switch">Already have an account? <button class="link-btn" id="show-signin" type="button">Sign in</button></p>
+      </form>
+    </div>
+    <div id="profile-area" hidden>
+      <div class="profile-head">
+        <button class="profile-avatar-btn" id="profile-avatar-btn" type="button" aria-label="Change profile picture" title="Change profile picture">
+          <img class="profile-avatar-large" id="profile-avatar-large" src="default-pfp-1.webp" alt="Profile picture">
+          <span class="profile-avatar-edit" aria-hidden="true">✎</span>
+        </button>
+        <div>
+          <p class="profile-line">Signed in as <strong id="profile-name"></strong></p>
+          <p class="profile-email" id="profile-email"></p>
+        </div>
+      </div>
+      <button class="link-btn" id="signout-btn" type="button">Sign out</button>
+      <h3>Saved shipping details</h3>
+      <p id="profile-shipping" class="profile-shipping"></p>
+      <h3>Order history</h3>
+      <p id="orders-empty" class="empty-note">No orders yet.</p>
+      <div id="orders-list" class="orders-list"></div>
+    </div>
+  </dialog>
+
+  <!--------------------| :: PINNED PRODUCTS PAGE :: |-------------------->
+  <dialog class="panel-dialog pinned-dialog" id="pinned-dialog" aria-labelledby="pinned-dialog-title">
+    <div class="dialog-head">
+      <h2 id="pinned-dialog-title">Pinned Products</h2>
+      <button class="dialog-close" type="button" data-close aria-label="Close pinned products">✕</button>
+    </div>
+    <p class="empty-note" id="pinned-empty">No pinned products yet. Select a product, then click the pin icon in the product box to save it here.</p>
+    <div class="pinned-list" id="pinned-list"></div>
+  </dialog>
+
+  <!--------------------| :: PROFILE PICTURE PICKER :: |-------------------->
+  <dialog class="panel-dialog avatar-dialog" id="avatar-dialog" aria-labelledby="avatar-title">
+    <div class="dialog-head">
+      <h2 id="avatar-title">Change profile picture</h2>
+      <button class="dialog-close" type="button" data-close aria-label="Close profile pictures">✕</button>
+    </div>
+    <div class="avatar-preview-wrap">
+      <img class="avatar-preview" id="avatar-preview" src="default-pfp-1.webp" alt="Current profile picture">
+    </div>
+    <div class="avatar-actions">
+      <button class="avatar-action" id="avatar-upload-btn" type="button">
+        <span class="avatar-action-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M12 5v14M5 12h14"></path>
+          </svg>
+        </span>
+        <span>Add your own picture</span>
+      </button>
+      <button class="avatar-action" id="avatar-defaults-btn" type="button" aria-expanded="false" aria-controls="avatar-defaults">
+        <span class="avatar-action-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+          </svg>
+        </span>
+        <span>Choose 5 default pfps</span>
+      </button>
+    </div>
+    <input class="sr-only" id="avatar-upload-input" type="file" accept="image/*" aria-label="Upload your own profile picture">
+    <div class="avatar-grid" id="avatar-defaults" hidden>
+      <button class="avatar-option" type="button" data-avatar="default-pfp-1.webp" aria-label="Default profile picture 1">
+        <img src="default-pfp-1.webp" alt="">
+      </button>
+      <button class="avatar-option" type="button" data-avatar="default-pfp-2.svg" aria-label="Default profile picture 2">
+        <img src="default-pfp-2.svg" alt="">
+      </button>
+      <button class="avatar-option" type="button" data-avatar="default-pfp-3.svg" aria-label="Default profile picture 3">
+        <img src="default-pfp-3.svg" alt="">
+      </button>
+      <button class="avatar-option" type="button" data-avatar="default-pfp-4.svg" aria-label="Default profile picture 4">
+        <img src="default-pfp-4.svg" alt="">
+      </button>
+      <button class="avatar-option" type="button" data-avatar="default-pfp-5.svg" aria-label="Default profile picture 5">
+        <img src="default-pfp-5.svg" alt="">
+      </button>
+    </div>
+    <p class="limit-note" id="avatar-note" role="status"></p>
+  </dialog>
+
+</body>
+</html>
