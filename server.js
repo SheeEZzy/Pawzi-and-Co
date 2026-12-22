@@ -31,7 +31,7 @@ function isStrongPassword(value) {
   if (/\s/.test(value)) return false;
   return /[A-Za-z]/.test(value) && /[0-9]/.test(value) && /[^A-Za-z0-9\s]/.test(value);
 }
-const DEMO_STOCK = 25;             /* every product starts with this many units */
+const DEMO_STOCK = 25;             /* starting units when a product has no baseStock */
 const MAX_BODY = 400 * 1024;      /* bytes */
 const SESSION_HOURS = 24;
 
@@ -584,11 +584,18 @@ server.on("error", (error) => {
   process.exit(1);
 });
 
-/* Demo only: fill every product again when the server starts. */
+/* Demo only: every product goes back to its starting stock when the server starts.
+   baseStock is the saved starting value. A low stock item that sold out goes back
+   to its low stock number. An out of stock item stays at 0. */
 function resetDemoStock() {
   const products = loadProducts();
   if (!products.length) return;
-  products.forEach(product => { product.stock = DEMO_STOCK; });
+  products.forEach(product => {
+    const base = Number.isFinite(product.baseStock) && product.baseStock >= 0
+      ? Math.floor(product.baseStock)
+      : DEMO_STOCK;
+    product.stock = base;
+  });
   saveProducts(products);
 }
 
@@ -597,6 +604,6 @@ resetDemoStock();
 server.listen(PORT, HOST, () => {
   console.log("Pawzi & Co. server is running at http://" + HOST + ":" + PORT);
   if (ON_RENDER) console.log("Render mode: listening on 0.0.0.0 with port " + PORT + ".");
-  console.log("Demo stock reset: every product has " + DEMO_STOCK + " units.");
+  console.log("Demo stock reset: every product is back at its starting stock.");
   console.log("Data files are in " + DATA_DIR);
 });

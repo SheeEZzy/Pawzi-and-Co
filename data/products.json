@@ -8,6 +8,7 @@
     "image": "D_Food_1.webp",
     "price": 279900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Pedigree adult beef and vegetables 20kg is a food & treats product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -20,7 +21,8 @@
     "title": "Pedigree dog treats mega box rodeo duos & jumbone 780g",
     "image": "D_Food_2.webp",
     "price": 149900,
-    "stock": 25,
+    "stock": 4,
+    "baseStock": 4,
     "description": "Pedigree dog treats mega box rodeo duos & jumbone 780g is a food & treats product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -33,7 +35,8 @@
     "title": "Pet Plus doggie biscuits 250g",
     "image": "D_Food_3.webp",
     "price": 29900,
-    "stock": 25,
+    "stock": 2,
+    "baseStock": 2,
     "description": "Pet Plus doggie biscuits 250g is a food & treats product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -47,6 +50,7 @@
     "image": "D_Food_4.webp",
     "price": 13500,
     "stock": 25,
+    "baseStock": 25,
     "description": "Monge Fresh pate with chunkies lamb 100g is a food & treats product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -59,7 +63,8 @@
     "title": "Pedigree Rodeo adult dog treats chicken sticks 123g",
     "image": "D_Food_5.webp",
     "price": 39900,
-    "stock": 25,
+    "stock": 0,
+    "baseStock": 0,
     "description": "Pedigree Rodeo adult dog treats chicken sticks 123g is a food & treats product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -72,7 +77,8 @@
     "title": "Jerhigh gold sliced chicken jerky 50g",
     "image": "D_Food_6.webp",
     "price": 13900,
-    "stock": 25,
+    "stock": 0,
+    "baseStock": 0,
     "description": "Jerhigh gold sliced chicken jerky 50g is a food & treats product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★★",
     "starsLabel": "5 out of 5 stars"
@@ -86,6 +92,7 @@
     "image": "D_Food_7.webp",
     "price": 36900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Mr bandit sport maxi chicken training treats 500g is a food & treats product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -99,6 +106,7 @@
     "image": "D_toys_1.webp",
     "price": 14500,
     "stock": 25,
+    "baseStock": 25,
     "description": "Durable rubber football toy is a toys & enrichment product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -112,6 +120,7 @@
     "image": "D_toys_2.webp",
     "price": 199900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Multifunctional interactive pet puzzle game slow-feeder is a toys & enrichment product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -125,6 +134,7 @@
     "image": "D_toys_3.webp",
     "price": 19900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Duck toy interactive chew plush is a toys & enrichment product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -138,6 +148,7 @@
     "image": "D_toys_4.webp",
     "price": 41500,
     "stock": 25,
+    "baseStock": 25,
     "description": "Interactive companion chew sausage toy is a toys & enrichment product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -151,6 +162,7 @@
     "image": "D_toys_5.webp",
     "price": 19900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Squeaky rubber bone toy for dogs is a toys & enrichment product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -164,6 +176,7 @@
     "image": "D_toys_6.webp",
     "price": 59900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Dog toothbrushing rubber chew toy is a toys & enrichment product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -177,6 +190,7 @@
     "image": "D_toys_7.webp",
     "price": 11000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Sounding toy rubber ball is a toys & enrichment product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -190,6 +204,7 @@
     "image": "D_Bed_1.webp",
     "price": 258900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Hipilife dog yurt kennel is a beds & housing product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -202,7 +217,8 @@
     "title": "Heavy duty large metal dog cage with wheels",
     "image": "D_Bed_2.webp",
     "price": 359900,
-    "stock": 25,
+    "stock": 3,
+    "baseStock": 3,
     "description": "Heavy duty large metal dog cage with wheels is a beds & housing product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -215,7 +231,8 @@
     "title": "Plush rectangular dog cushion",
     "image": "D_Bed_3.webp",
     "price": 85000,
-    "stock": 25,
+    "stock": 5,
+    "baseStock": 5,
     "description": "Plush rectangular dog cushion is a beds & housing product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -229,6 +246,7 @@
     "image": "D_Bed_4.webp",
     "price": 73900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Waterproof outdoor sleeping foldable bed home is a beds & housing product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -241,7 +259,8 @@
     "title": "Foldable large elevated dog bed breathable comfortable washable mesh",
     "image": "D_Bed_5.webp",
     "price": 116900,
-    "stock": 25,
+    "stock": 0,
+    "baseStock": 0,
     "description": "Foldable large elevated dog bed breathable comfortable washable mesh is a beds & housing product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -255,6 +274,7 @@
     "image": "D_Bed_6.webp",
     "price": 129900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Outdoor waterproof pet tent bed is a beds & housing product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -267,7 +287,8 @@
     "title": "Indoor/outdoor versatile pet cooling mat",
     "image": "D_Bed_7.webp",
     "price": 22900,
-    "stock": 25,
+    "stock": 0,
+    "baseStock": 0,
     "description": "Indoor/outdoor versatile pet cooling mat is a beds & housing product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -281,6 +302,7 @@
     "image": "D_groom_1.webp",
     "price": 19900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Stainless steel dog grooming brush is a grooming & hygiene product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -294,6 +316,7 @@
     "image": "D_groom_2.webp",
     "price": 109900,
     "stock": 25,
+    "baseStock": 25,
     "description": "4 - in - 1 electric grooming set is a grooming & hygiene product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -307,6 +330,7 @@
     "image": "D_groom_3.webp",
     "price": 16700,
     "stock": 25,
+    "baseStock": 25,
     "description": "Grooming scissors kit for dogs is a grooming & hygiene product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -320,6 +344,7 @@
     "image": "D_groom_4.webp",
     "price": 32900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Hammock fixed noose restraint bag is a grooming & hygiene product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -333,6 +358,7 @@
     "image": "D_groom_5.webp",
     "price": 74600,
     "stock": 25,
+    "baseStock": 25,
     "description": "Foldable dog grooming stand mesh support is a grooming & hygiene product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -346,6 +372,7 @@
     "image": "D_groom_6.webp",
     "price": 16900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Stainless steel pet nail clippers is a grooming & hygiene product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -359,6 +386,7 @@
     "image": "D_groom_7.webp",
     "price": 18800,
     "stock": 25,
+    "baseStock": 25,
     "description": "Bath comb shampoo massage brush is a grooming & hygiene product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -372,6 +400,7 @@
     "image": "D_health_1.webp",
     "price": 33900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Tovitar allergy support bites for dog is a health & wellness product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -385,6 +414,7 @@
     "image": "D_health_2.webp",
     "price": 30000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Tovitar probiotics soft chew is a health & wellness product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -398,6 +428,7 @@
     "image": "D_health_3.webp",
     "price": 37900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Poainta dog skin immune tablet allergy relief boost vitamin is a health & wellness product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -411,6 +442,7 @@
     "image": "D_health_4.webp",
     "price": 15800,
     "stock": 25,
+    "baseStock": 25,
     "description": "Poainta dewormer fenbendazole tablet is a health & wellness product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -424,6 +456,7 @@
     "image": "D_health_5.webp",
     "price": 49900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Biogenta eye drops with antibacterial formula is a health & wellness product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -437,6 +470,7 @@
     "image": "D_health_6.webp",
     "price": 18800,
     "stock": 25,
+    "baseStock": 25,
     "description": "BronchoAid 60ml is a health & wellness product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -450,6 +484,7 @@
     "image": "D_health_7.webp",
     "price": 36900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Flea and tick remover killer spray is a health & wellness product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -463,6 +498,7 @@
     "image": "D_walking_1.webp",
     "price": 62300,
     "stock": 25,
+    "baseStock": 25,
     "description": "Petwell no-pull dog harness is a walking or training gear product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -476,6 +512,7 @@
     "image": "D_walking_2.webp",
     "price": 158900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Hipipet whole body lift harness set breathable bag for outdoor is a walking or training gear product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -489,6 +526,7 @@
     "image": "D_walking_3.webp",
     "price": 43500,
     "stock": 25,
+    "baseStock": 25,
     "description": "Outdoor anti slip shoes paw protector adjustable suspender is a walking or training gear product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -502,6 +540,7 @@
     "image": "D_walking_4.webp",
     "price": 77000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Hands-free dog leash - adjustable bungee leash for outdoor is a walking or training gear product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -515,6 +554,7 @@
     "image": "D_walking_5.webp",
     "price": 388900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Pet dog agility training set is a walking or training gear product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -528,6 +568,7 @@
     "image": "D_walking_6.webp",
     "price": 179900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Adjustable lightweight dog wheelchair is a walking or training gear product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -541,6 +582,7 @@
     "image": "D_walking_7.webp",
     "price": 49900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Tactical adjustable dog collar and rope set is a walking or training gear product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -554,6 +596,7 @@
     "image": "D_foodware_1.webp",
     "price": 19900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Buy 1 take 1 stainless durable dog bowl is a foodware product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -567,6 +610,7 @@
     "image": "D_foodware_2.webp",
     "price": 23900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Hanging stainless steel bowl is a foodware product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -580,6 +624,7 @@
     "image": "D_foodware_3.webp",
     "price": 67900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Adjustable height dog feeder double bowl is a foodware product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -593,6 +638,7 @@
     "image": "D_foodware_4.webp",
     "price": 32000,
     "stock": 25,
+    "baseStock": 25,
     "description": "2 - in - 1 feeder bowl with water is a foodware product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -606,6 +652,7 @@
     "image": "D_foodware_5.webp",
     "price": 16700,
     "stock": 25,
+    "baseStock": 25,
     "description": "Chewy and co slow feeder bowl is a foodware product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -619,6 +666,7 @@
     "image": "D_foodware_6.webp",
     "price": 23400,
     "stock": 25,
+    "baseStock": 25,
     "description": "Silicon portable food bow is a foodware product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -632,6 +680,7 @@
     "image": "D_foodware_7.webp",
     "price": 19000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Spill proof non-slip inclined bowl is a foodware product for dogs. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -645,6 +694,7 @@
     "image": "C_food_1.webp",
     "price": 21500,
     "stock": 25,
+    "baseStock": 25,
     "description": "Purrcey Cat Premium All Life Stages Tuna (1.5kg) is a food & treats product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -658,6 +708,7 @@
     "image": "C_food_2.webp",
     "price": 179920,
     "stock": 25,
+    "baseStock": 25,
     "description": "Soulistic Moist & Tender Tuna & Beef Wet Cat Food is a food & treats product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -671,6 +722,7 @@
     "image": "C_food_3.webp",
     "price": 9000,
     "stock": 25,
+    "baseStock": 25,
     "description": "M-PETS Crunchy Bites Tuna Cat Treats (60g) is a food & treats product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -684,6 +736,7 @@
     "image": "C_food_4.webp",
     "price": 354891,
     "stock": 25,
+    "baseStock": 25,
     "description": "Whimzees by Wellness Brushzees XS Dental Treats (48 count) is a food & treats product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -697,6 +750,7 @@
     "image": "C_food_5.webp",
     "price": 35000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Cat Sushi Ancient Grain Cat Treats — Umami Millet & Beef (2 oz) is a food & treats product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -710,6 +764,7 @@
     "image": "C_food_6.webp",
     "price": 289970,
     "stock": 25,
+    "baseStock": 25,
     "description": "PetAg Milk Replacer Plus for Kittens (10.5 oz / 300g) is a food & treats product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★★",
     "starsLabel": "5 out of 5 stars"
@@ -723,6 +778,7 @@
     "image": "C_food_7.webp",
     "price": 36500,
     "stock": 25,
+    "baseStock": 25,
     "description": "Powercat Cat Food Oceantuna 0.5 kgs is a food & treats product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -736,6 +792,7 @@
     "image": "C_toy_1.webp",
     "price": 2500,
     "stock": 25,
+    "baseStock": 25,
     "description": "Cat Kitten Teaser Plush Wand with Bell Pet Toy is a toys & enrichment product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -749,6 +806,7 @@
     "image": "C_toy_2.webp",
     "price": 25000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Petstages Catnip Chew Mice is a toys & enrichment product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -762,6 +820,7 @@
     "image": "C_toy_3.webp",
     "price": 199259,
     "stock": 25,
+    "baseStock": 25,
     "description": "Trixie Scratcher 62cm Black is a toys & enrichment product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -775,6 +834,7 @@
     "image": "C_toy_4.webp",
     "price": 35900,
     "stock": 25,
+    "baseStock": 25,
     "description": "UTSÅDD play tunnel for cat is a toys & enrichment product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -788,6 +848,7 @@
     "image": "C_toy_5.webp",
     "price": 210009,
     "stock": 25,
+    "baseStock": 25,
     "description": "YVE LIFE Automatic motion activate laser Cat toy is a toys & enrichment product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -801,6 +862,7 @@
     "image": "C_toy_6.webp",
     "price": 3000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Interactive Cat Toy Ball with Feather Detail for Indoor Cats is a toys & enrichment product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -814,6 +876,7 @@
     "image": "C_toy_7.webp",
     "price": 98500,
     "stock": 25,
+    "baseStock": 25,
     "description": "Catstages Nina Ottoson Buggin’ Out Puzzle & play cat is a toys & enrichment product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -827,6 +890,7 @@
     "image": "C_bed_1.webp",
     "price": 258900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Catsatges Purrfect Petals Cat Bed is a beds & housing product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -840,6 +904,7 @@
     "image": "C_bed_2.webp",
     "price": 285400,
     "stock": 25,
+    "baseStock": 25,
     "description": "Wooden Cat Tree Tower with Space Capsule is a beds & housing product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -853,6 +918,7 @@
     "image": "C_bed_3.webp",
     "price": 209900,
     "stock": 25,
+    "baseStock": 25,
     "description": "WagCave Cat Cave Bed is a beds & housing product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -866,6 +932,7 @@
     "image": "C_bed_4.webp",
     "price": 50915,
     "stock": 25,
+    "baseStock": 25,
     "description": "Petplay Warm & Cozy cat window perch is a beds & housing product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -879,6 +946,7 @@
     "image": "C_bed_5.webp",
     "price": 59900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Teeker Large Cardboard Pet Cat Scratcher House is a beds & housing product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -892,6 +960,7 @@
     "image": "C_bed_6.webp",
     "price": 391414,
     "stock": 25,
+    "baseStock": 25,
     "description": "Petmate Litter Dome Cleanup Pearl is a beds & housing product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -905,6 +974,7 @@
     "image": "C_bed_7.webp",
     "price": 262000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Aspen Pet Self Warming Bed is a beds & housing product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -918,6 +988,7 @@
     "image": "C_groom_1.webp",
     "price": 135800,
     "stock": 25,
+    "baseStock": 25,
     "description": "JW Pet Gripsoft Cat Slicker Brush is a grooming & hygiene product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -931,6 +1002,7 @@
     "image": "C_groom_2.webp",
     "price": 11100,
     "stock": 25,
+    "baseStock": 25,
     "description": "Nunbell Black & Green Pet Nail Clipper is a grooming & hygiene product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -944,6 +1016,7 @@
     "image": "C_groom_3.webp",
     "price": 65626,
     "stock": 25,
+    "baseStock": 25,
     "description": "Vet’s Best Waterless Cat Bath No Rinse waterless dry Shampoo for Cats is a grooming & hygiene product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -957,6 +1030,7 @@
     "image": "C_groom_4.webp",
     "price": 18000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Van Ness litter scoop regular is a grooming & hygiene product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -970,6 +1044,7 @@
     "image": "C_groom_5.webp",
     "price": 32700,
     "stock": 25,
+    "baseStock": 25,
     "description": "Kit Cat soya clump soybean litter is a grooming & hygiene product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -983,6 +1058,7 @@
     "image": "C_groom_6.webp",
     "price": 8500,
     "stock": 25,
+    "baseStock": 25,
     "description": "Pet Soft Pet Wipes is a grooming & hygiene product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -996,6 +1072,7 @@
     "image": "C_groom_7.webp",
     "price": 119900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Cat Brush for Deshedding Long & Short Hair is a grooming & hygiene product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1009,6 +1086,7 @@
     "image": "C_health_1.webp",
     "price": 95992,
     "stock": 25,
+    "baseStock": 25,
     "description": "NutriVet Hairball Paw Gel for cats salmon 3oz is a health & wellness product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1022,6 +1100,7 @@
     "image": "C_health_2.webp",
     "price": 149900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Tomlyn Laxatone Hairball Remedy Gel is a health & wellness product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1035,6 +1114,7 @@
     "image": "C_health_3.webp",
     "price": 51900,
     "stock": 25,
+    "baseStock": 25,
     "description": "NANOVET Pet hairball remedy gel for cats 125g is a health & wellness product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1048,6 +1128,7 @@
     "image": "C_health_4.webp",
     "price": 251958,
     "stock": 25,
+    "baseStock": 25,
     "description": "Comfort Zone Multi-cat Diffuser kit is a health & wellness product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1061,6 +1142,7 @@
     "image": "C_health_5.webp",
     "price": 22950,
     "stock": 25,
+    "baseStock": 25,
     "description": "Cat Calming Diffuser plug-in Pheromone Relaxant for Cats is a health & wellness product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1074,6 +1156,7 @@
     "image": "C_health_6.webp",
     "price": 178800,
     "stock": 25,
+    "baseStock": 25,
     "description": "Frontline Spot On for cats is a health & wellness product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1087,6 +1170,7 @@
     "image": "C_health_7.webp",
     "price": 146900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Advocate Flea & Tick Spot On for small cats (3 Pipettes) is a health & wellness product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1100,6 +1184,7 @@
     "image": "C_gear_1.webp",
     "price": 69300,
     "stock": 25,
+    "baseStock": 25,
     "description": "Zee.Cat Swell Cat Harness + Leash Set is a walking or training gear product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1113,6 +1198,7 @@
     "image": "C_gear_2.webp",
     "price": 229900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Pawpycup Canvas Cat Backpack Carrier is a walking or training gear product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1126,6 +1212,7 @@
     "image": "C_gear_3.webp",
     "price": 200000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Outdoor Bengal Cat Clicker training kit is a walking or training gear product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1139,6 +1226,7 @@
     "image": "C_gear_4.webp",
     "price": 82000,
     "stock": 25,
+    "baseStock": 25,
     "description": "BirdsBeSafe Full Strech Breakaway Cat Collar + Bellr is a walking or training gear product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1152,6 +1240,7 @@
     "image": "C_gear_5.webp",
     "price": 547963,
     "stock": 25,
+    "baseStock": 25,
     "description": "Tractive GPS Tracker for Cats 6 Mini is a walking or training gear product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1165,6 +1254,7 @@
     "image": "C_gear_6.webp",
     "price": 22000,
     "stock": 25,
+    "baseStock": 25,
     "description": "PawsWalk Rapid Absorption Pee Training Pads is a walking or training gear product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1178,6 +1268,7 @@
     "image": "C_gear_7.webp",
     "price": 88900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Doogo Foldable Pet Stroller is a walking or training gear product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1191,6 +1282,7 @@
     "image": "C_foodware_1.webp",
     "price": 26500,
     "stock": 25,
+    "baseStock": 25,
     "description": "Trixie Ceramic Bowl for Cats 300 ml/12cm is a foodware product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1204,6 +1296,7 @@
     "image": "C_foodware_2.webp",
     "price": 456825,
     "stock": 25,
+    "baseStock": 25,
     "description": "PetSafe Drinkwell 360 Stainless Steel Pet Fountain is a foodware product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1217,6 +1310,7 @@
     "image": "C_foodware_3.webp",
     "price": 67900,
     "stock": 25,
+    "baseStock": 25,
     "description": "DAIMARU Smart Pet Feeder is a foodware product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1230,6 +1324,7 @@
     "image": "C_foodware_4.webp",
     "price": 42528,
     "stock": 25,
+    "baseStock": 25,
     "description": "Petstages Cat Bowl Fun feeder is a foodware product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1243,6 +1338,7 @@
     "image": "C_foodware_5.webp",
     "price": 14000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Elevated Stainless Steel Cat Bowl Stand with 15 Degree Tilt is a foodware product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1256,6 +1352,7 @@
     "image": "C_foodware_6.webp",
     "price": 16945,
     "stock": 25,
+    "baseStock": 25,
     "description": "2.3L Airtight Pet Food Storage Container with Measuring Cup is a foodware product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1269,6 +1366,7 @@
     "image": "C_foodware_7.webp",
     "price": 59983,
     "stock": 25,
+    "baseStock": 25,
     "description": "Messy Cat Reversible Silicone Lick & Feed Mat is a foodware product for cats. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1282,6 +1380,7 @@
     "image": "R_Food_1.webp",
     "price": 239900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Supreme Science Selective House Rabbit Food is a food & treats product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1295,6 +1394,7 @@
     "image": "R_Food_2.webp",
     "price": 230500,
     "stock": 25,
+    "baseStock": 25,
     "description": "Sherwood Pet health Adult Rabbit Food - Measured Timothy Pellet is a food & treats product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1308,6 +1408,7 @@
     "image": "R_Food_3.webp",
     "price": 75000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Oxbow Essentials Senior Rabbit Food is a food & treats product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1321,6 +1422,7 @@
     "image": "R_Food_4.webp",
     "price": 51000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Liah’s Timothy Hay-based Rabbit Diet is a food & treats product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1334,6 +1436,7 @@
     "image": "R_Food_5.webp",
     "price": 19900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Fulikai F083 Formula for Adult Rabbits is a food & treats product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1347,6 +1450,7 @@
     "image": "R_Food_6.webp",
     "price": 36200,
     "stock": 25,
+    "baseStock": 25,
     "description": "Josantry Pasture Fiber Food (CST204) Grass Fiber Rabbit Feed is a food & treats product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1360,6 +1464,7 @@
     "image": "R_Food_7.webp",
     "price": 89300,
     "stock": 25,
+    "baseStock": 25,
     "description": "Burgress Excel Rabbit Nuggets is a food & treats product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1373,6 +1478,7 @@
     "image": "R_Toy_1.webp",
     "price": 49900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Oxbow Enriched Life Apple Stick Bouquet is a toys & enrichment product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1386,6 +1492,7 @@
     "image": "R_Toy_2.webp",
     "price": 33200,
     "stock": 25,
+    "baseStock": 25,
     "description": "Oxbow Enriched Life Timothy Flowers is a toys & enrichment product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1399,6 +1506,7 @@
     "image": "R_Toy_3.webp",
     "price": 9000,
     "stock": 25,
+    "baseStock": 25,
     "description": "4-in-1 Natural Chew Toys Set is a toys & enrichment product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1412,6 +1520,7 @@
     "image": "R_Toy_4.jpeg",
     "price": 6500,
     "stock": 25,
+    "baseStock": 25,
     "description": "Animo Timothy Hay & Flower Chew Sticks is a toys & enrichment product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1425,6 +1534,7 @@
     "image": "R_Toy_5.webp",
     "price": 148000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Oxbow Timothy Club Timothy Tunnel is a toys & enrichment product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1438,6 +1548,7 @@
     "image": "R_Toy_6.webp",
     "price": 41000,
     "stock": 25,
+    "baseStock": 25,
     "description": "3-way collapsible Rainbow Pet Tunnel with Hanging Ball is a toys & enrichment product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1451,6 +1562,7 @@
     "image": "R_Toy_7.webp",
     "price": 41000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Oxbow Enriched Life Roll Arounds is a toys & enrichment product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1464,6 +1576,7 @@
     "image": "R_Bed_1.webp",
     "price": 717900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Ferplast Casita 120 Rabbit & Guinea Pig Cage is a beds & housing product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1477,6 +1590,7 @@
     "image": "R_Bed_2.webp",
     "price": 236900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Daytona R1 / R2 Rabbit & Guinea Pig cage is a beds & housing product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1490,6 +1604,7 @@
     "image": "R_Bed_3.webp",
     "price": 971800,
     "stock": 25,
+    "baseStock": 25,
     "description": "2-story Wooden Rabbit hutch on wheels is a beds & housing product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1503,6 +1618,7 @@
     "image": "R_Bed_4.webp",
     "price": 812900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Solid Wood Outdoor Pet Villa / Rabbit Hutch with Straw roof is a beds & housing product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1516,6 +1632,7 @@
     "image": "R_Bed_5.webp",
     "price": 489900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Extra Large Wooden Rabbit Castle Hideout with Ramp & Hay feeder is a beds & housing product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1529,6 +1646,7 @@
     "image": "R_Bed_6.webp",
     "price": 49900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Histotree Woven Natural Grass Rabbit / House Hideout is a beds & housing product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1542,6 +1660,7 @@
     "image": "R_Bed_7.webp",
     "price": 32900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Hilabee Woven Rattan / Bamboo Pet cooling Mat is a beds & housing product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1555,6 +1674,7 @@
     "image": "R_Groom_1.webp",
     "price": 159900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Crafterlife Small Animal Pet Grooming Kit Pet Shredding Slicker Brush is a grooming & hygiene product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1568,6 +1688,7 @@
     "image": "R_Groom_2.webp",
     "price": 149900,
     "stock": 25,
+    "baseStock": 25,
     "description": "8Pcs VCZONE Pink Small Animal Grooming Kit with Nail Clipper Comb Brush for Rabbits is a grooming & hygiene product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1581,6 +1702,7 @@
     "image": "R_Groom_3.webp",
     "price": 31000,
     "stock": 25,
+    "baseStock": 25,
     "description": "YEGBONG Rabbit Detangling & Conditioning Spray 100ml – Strawberry Scent is a grooming & hygiene product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1594,6 +1716,7 @@
     "image": "R_Groom_4.webp",
     "price": 21500,
     "stock": 25,
+    "baseStock": 25,
     "description": "Bioline Shampoo for Small Animals 200ml is a grooming & hygiene product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1607,6 +1730,7 @@
     "image": "R_Groom_5.webp",
     "price": 155000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Groomi Pet Care Groomi Tool is a grooming & hygiene product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1620,6 +1744,7 @@
     "image": "R_Groom_6.webp",
     "price": 129900,
     "stock": 25,
+    "baseStock": 25,
     "description": "GuineaDad CuddleComb Pet Brush for Dogs, Cats, Rabbits and Guinea Pigs is a grooming & hygiene product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1633,6 +1758,7 @@
     "image": "R_Groom_7.webp",
     "price": 159000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Professional Dematting Pet Comb is a grooming & hygiene product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1646,6 +1772,7 @@
     "image": "R_health_1.webp",
     "price": 75000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Oxbow CRITICAL CARE Herbivore (141g/454g) Recovery Food for Guinea Pigs and Rabbits is a health & wellness product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1659,6 +1786,7 @@
     "image": "R_health_2.webp",
     "price": 199900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Sherwood Recovery Rabbit Emergency Kit is a health & wellness product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1672,6 +1800,7 @@
     "image": "R_health_3.webp",
     "price": 52500,
     "stock": 25,
+    "baseStock": 25,
     "description": "OXBOW NATURAL SCIENCE SUPPORT SUPPLEMENT Rabbit Guinea Pig Chinchilla Hamster is a health & wellness product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1685,6 +1814,7 @@
     "image": "R_health_4.webp",
     "price": 120500,
     "stock": 25,
+    "baseStock": 25,
     "description": "PetAg Benebac Plus Gel 30g Helps Digest In Dogs Cat, and Rabbits is a health & wellness product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1698,6 +1828,7 @@
     "image": "R_health_5.webp",
     "price": 34900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Aniamor Rabbit Multivitamin Drop Vitamin A Biotin Niacinamide with Choline Cloride is a health & wellness product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1711,6 +1842,7 @@
     "image": "R_health_6.webp",
     "price": 114900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Vetericyn Hydrogel Spray is a health & wellness product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1724,6 +1856,7 @@
     "image": "R_health_7.webp",
     "price": 96700,
     "stock": 25,
+    "baseStock": 25,
     "description": "S.O.S. All Over Healing Balm is a health & wellness product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1737,6 +1870,7 @@
     "image": "R_gear_1.webp",
     "price": 13000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Small Pet Harness and Leash Set Bunny Adjustable Escape-Proof Soft Breathable Mesh Vest is a walking or training gear product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1750,6 +1884,7 @@
     "image": "R_gear_2.jpeg",
     "price": 70000,
     "stock": 25,
+    "baseStock": 25,
     "description": "TYJC Animal Harness Leash Set, Soft Vest Chest Strap Escape Proof Vest, Escape Proof Denim is a walking or training gear product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1763,6 +1898,7 @@
     "image": "R_gear_3.webp",
     "price": 33400,
     "stock": 25,
+    "baseStock": 25,
     "description": "BLISS Ferret Escape-Proof Harness, Plaid Adjustable Squirrel Harness Leash, Pet Anti Loss is a walking or training gear product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1776,6 +1912,7 @@
     "image": "R_gear_4.webp",
     "price": 75000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Trixie Target Stick for Pet Tricks! is a walking or training gear product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1789,6 +1926,7 @@
     "image": "R_gear_5.webp",
     "price": 145900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Rabbit Jump Bar, Wooden Training Jumping Hurdle | Adjustable Height Training Games for Rabbit tricks is a walking or training gear product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1802,6 +1940,7 @@
     "image": "R_gear_6.webp",
     "price": 156700,
     "stock": 25,
+    "baseStock": 25,
     "description": "Happy Hachi Rabbits Harness, With Elastic Lead, Adjustable Rabbit Harness And Lead Set is a walking or training gear product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1815,6 +1954,7 @@
     "image": "R_gear_7.webp",
     "price": 26600,
     "stock": 25,
+    "baseStock": 25,
     "description": "Hmeishop Yosoo Small Pet Harness Leash Set Rabbit and Adjustable for Rabbits is a walking or training gear product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1828,6 +1968,7 @@
     "image": "R_foodware_1.webp",
     "price": 66713,
     "stock": 25,
+    "baseStock": 25,
     "description": "Trixie Ceramic Bowl is a foodware product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1841,6 +1982,7 @@
     "image": "R_foodware_2.webp",
     "price": 36981,
     "stock": 25,
+    "baseStock": 25,
     "description": "Trixie Ceramic Bowl for Rabbits is a foodware product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1854,6 +1996,7 @@
     "image": "R_foodware_3.webp",
     "price": 25900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Rabbit Hay Feeder/Rack Keep Grass Green & Fresh is a foodware product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1867,6 +2010,7 @@
     "image": "R_foodware_4.webp",
     "price": 13000,
     "stock": 25,
+    "baseStock": 25,
     "description": "YEW Hanging Hay Bag Large Capacity 2/3 Holes Small Animal Feeder Bag is a foodware product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1880,6 +2024,7 @@
     "image": "R_foodware_5.webp",
     "price": 56007,
     "stock": 25,
+    "baseStock": 25,
     "description": "Trixie Honey & Hopper Water Bottle is a foodware product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1893,6 +2038,7 @@
     "image": "R_foodware_6.webp",
     "price": 17900,
     "stock": 25,
+    "baseStock": 25,
     "description": "2-in-1 Gravity Pet Feeder & Siphon Water Dispenser 1000ML is a foodware product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1906,6 +2052,7 @@
     "image": "R_foodware_7.webp",
     "price": 69900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Airtight Square Pet Food Storage Bin is a foodware product for rabbits. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1919,6 +2066,7 @@
     "image": "H_food_1.webp",
     "price": 94552,
     "stock": 25,
+    "baseStock": 25,
     "description": "Haylage Premium dust free hay is a food & treats product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1932,6 +2080,7 @@
     "image": "H_food_2.webp",
     "price": 89359,
     "stock": 25,
+    "baseStock": 25,
     "description": "Red Mills Simply Natural Cubes is a food & treats product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1945,6 +2094,7 @@
     "image": "H_food_3.webp",
     "price": 216700,
     "stock": 25,
+    "baseStock": 25,
     "description": "Johnsons Every Horse Fibre Balancer 20kg is a food & treats product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1958,6 +2108,7 @@
     "image": "H_food_4.webp",
     "price": 158040,
     "stock": 25,
+    "baseStock": 25,
     "description": "Baileys Light Chaff Molasses Free Horse Feed High Fibre Food is a food & treats product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1971,6 +2122,7 @@
     "image": "H_food_5.webp",
     "price": 28000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Bite-Size Nuggets Horse Treats is a food & treats product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1984,6 +2136,7 @@
     "image": "H_food_6.webp",
     "price": 35347,
     "stock": 25,
+    "baseStock": 25,
     "description": "Apple Snacks Treats is a food & treats product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -1997,6 +2150,7 @@
     "image": "H_food_7.webp",
     "price": 249900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Rockies Field and Stable Horse Lick Blocks is a food & treats product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2010,6 +2164,7 @@
     "image": "H_toys_1.webp",
     "price": 224900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Horsemen’s Pride Jolly Ball is a toys & enrichment product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2023,6 +2178,7 @@
     "image": "H_toys_2.webp",
     "price": 162900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Equine Treat Ball is a toys & enrichment product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2036,6 +2192,7 @@
     "image": "H_toys_3.webp",
     "price": 356800,
     "stock": 25,
+    "baseStock": 25,
     "description": "Horse Toy QHP is a toys & enrichment product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2049,6 +2206,7 @@
     "image": "H_toys_4.webp",
     "price": 223900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Play Ball Jolly Ball 25cm With Flavour is a toys & enrichment product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2062,6 +2220,7 @@
     "image": "H_toys_5.webp",
     "price": 110000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Horslyx Minix Horse Licks is a toys & enrichment product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2075,6 +2234,7 @@
     "image": "H_toys_6.webp",
     "price": 148900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Likit Graze Maze Lick Mat is a toys & enrichment product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2088,6 +2248,7 @@
     "image": "H_toys_7.webp",
     "price": 2567800,
     "stock": 25,
+    "baseStock": 25,
     "description": "TieDex UK Polycarbonate Indoor & Outdoor Mirror, Circular - 663-4618 is a toys & enrichment product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2101,6 +2262,7 @@
     "image": "H_bed_1.webp",
     "price": 149000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Horse Stapp Mat Rectangular Gray Stall Mat is a beds & housing product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2114,6 +2276,7 @@
     "image": "H_bed_2.webp",
     "price": 50000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Strawmax Pellet Bedding is a beds & housing product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2127,6 +2290,7 @@
     "image": "H_bed_3.webp",
     "price": 89900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Bedmax 18kg R&R Country is a beds & housing product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2140,6 +2304,7 @@
     "image": "H_bed_4.webp",
     "price": 7699900,
     "stock": 25,
+    "baseStock": 25,
     "description": "ShelterLogic 20 x 8 ft. 3-in-1 Run-in Shelter is a beds & housing product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2153,6 +2318,7 @@
     "image": "H_bed_5.webp",
     "price": 2709900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Door Steel Premium Stable 4 panel Door is a beds & housing product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2166,6 +2332,7 @@
     "image": "H_bed_6.webp",
     "price": 381500,
     "stock": 25,
+    "baseStock": 25,
     "description": "Hmeishop Adjustable Heavy Duty Polyester Horse Stall Guard is a beds & housing product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2179,6 +2346,7 @@
     "image": "H_bed_7.webp",
     "price": 200800,
     "stock": 25,
+    "baseStock": 25,
     "description": "Portable Material Horse Stall Safety Barrier is a beds & housing product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2192,6 +2360,7 @@
     "image": "H_groom_1.webp",
     "price": 79900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Cameo The Finishing Touch Horse Hair Body Brush is a grooming & hygiene product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2205,6 +2374,7 @@
     "image": "H_groom_2.webp",
     "price": 49900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Cameo Meta Curry Comb is a grooming & hygiene product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2218,6 +2388,7 @@
     "image": "H_groom_3.webp",
     "price": 39900,
     "stock": 25,
+    "baseStock": 25,
     "description": "EZI-Groom Grip Mane & Tail Brush is a grooming & hygiene product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2231,6 +2402,7 @@
     "image": "H_groom_4.webp",
     "price": 9900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Shires Hoof Pick is a grooming & hygiene product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2244,6 +2416,7 @@
     "image": "H_groom_5.webp",
     "price": 19950,
     "stock": 25,
+    "baseStock": 25,
     "description": "Mane N Tail Original Shampoo 120ml is a grooming & hygiene product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2257,6 +2430,7 @@
     "image": "H_groom_6.webp",
     "price": 29900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Cameo Sweat Scraper is a grooming & hygiene product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2270,6 +2444,7 @@
     "image": "H_groom_7.webp",
     "price": 19900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Carr Day Martin Horse Care Sponge is a grooming & hygiene product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2283,6 +2458,7 @@
     "image": "H_health_1.webp",
     "price": 475000,
     "stock": 25,
+    "baseStock": 25,
     "description": "FAK037 Multi First Aid Kit is a health & wellness product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2296,6 +2472,7 @@
     "image": "H_health_2.webp",
     "price": 202700,
     "stock": 25,
+    "baseStock": 25,
     "description": "Absorbine UltraShield EX Insecticide & Repellent is a health & wellness product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2309,6 +2486,7 @@
     "image": "H_health_3.webp",
     "price": 129900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Vetericyn Plus Antimicrobial Wound Care Spray (89ml) is a health & wellness product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2322,6 +2500,7 @@
     "image": "H_health_4.webp",
     "price": 96000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Effol Green Horse Hoof Ointment (500 mL) is a health & wellness product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2335,6 +2514,7 @@
     "image": "H_health_5.webp",
     "price": 58900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Ranvet Electrolyte Replacer (2kg) is a health & wellness product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2348,6 +2528,7 @@
     "image": "H_health_6.webp",
     "price": 259900,
     "stock": 25,
+    "baseStock": 25,
     "description": "SmartFlex Senior Pellets is a health & wellness product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2361,6 +2542,7 @@
     "image": "H_health_7.webp",
     "price": 176700,
     "stock": 25,
+    "baseStock": 25,
     "description": "Zimecterin Gold Horse Dewormer Paste is a health & wellness product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2374,6 +2556,7 @@
     "image": "H_gear_1.webp",
     "price": 359900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Kincade Soft Lunge Line with Circle Markers is a walking or training gear product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2387,6 +2570,7 @@
     "image": "H_gear_2.webp",
     "price": 102500,
     "stock": 25,
+    "baseStock": 25,
     "description": "Shires Spiral Lunge Whip is a walking or training gear product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2400,6 +2584,7 @@
     "image": "H_gear_3.webp",
     "price": 189900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Professionals Choice Training Stick is a walking or training gear product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2413,6 +2598,7 @@
     "image": "H_gear_4.webp",
     "price": 16500,
     "stock": 25,
+    "baseStock": 25,
     "description": "Clicker Sound Trainer for Horses is a walking or training gear product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2426,6 +2612,7 @@
     "image": "H_gear_5.webp",
     "price": 262000,
     "stock": 25,
+    "baseStock": 25,
     "description": "Dressage Cones with letters PVC Horse training markers set Equestrian for Arena is a walking or training gear product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2439,6 +2626,7 @@
     "image": "H_gear_6.webp",
     "price": 719205,
     "stock": 25,
+    "baseStock": 25,
     "description": "Kit Cavaletti Caprili + Pole is a walking or training gear product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2452,6 +2640,7 @@
     "image": "H_gear_7.webp",
     "price": 23400,
     "stock": 25,
+    "baseStock": 25,
     "description": "NH> Horse Training Flags with telescopic flagpole set portable Horseback Riding Gear is a walking or training gear product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2465,6 +2654,7 @@
     "image": "H_foodware_1.webp",
     "price": 319900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Stubs Jumbo Bucket is a foodware product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2478,6 +2668,7 @@
     "image": "H_foodware_2.webp",
     "price": 68727,
     "stock": 25,
+    "baseStock": 25,
     "description": "Hippo-tonic Flexi Bucket is a foodware product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2491,6 +2682,7 @@
     "image": "H_foodware_3.webp",
     "price": 79900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Shires Deluxe Haynet is a foodware product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2504,6 +2696,7 @@
     "image": "H_foodware_4.webp",
     "price": 182500,
     "stock": 25,
+    "baseStock": 25,
     "description": "Automatic Horse Waterer stainless steel trough is a foodware product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2517,6 +2710,7 @@
     "image": "H_foodware_5.webp",
     "price": 115900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Shires 1024 Slow Feed Haynet is a foodware product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2530,6 +2724,7 @@
     "image": "H_foodware_6.webp",
     "price": 120900,
     "stock": 25,
+    "baseStock": 25,
     "description": "Kerbi Jerry Feed bin is a foodware product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"
@@ -2543,6 +2738,7 @@
     "image": "H_foodware_7.webp",
     "price": 162938,
     "stock": 25,
+    "baseStock": 25,
     "description": "Feeder with handle and hooks is a foodware product for horses. Pawzi & Co. checks every item before packing and delivery.",
     "starsText": "★★★★☆",
     "starsLabel": "4 out of 5 stars"

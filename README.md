@@ -15,7 +15,7 @@ Small pet store web app. The page is HTML, CSS and JavaScript. The server is Nod
 
 npm start frees port 4321 first, so a leftover server will not block it. Change the port with `PORT=5000 npm start` if needed.
 
-Demo stock: every product gets 25 units again each time the server starts. Accounts and orders are kept in their `.json` files.
+Demo stock: every product goes back to its starting stock each time the server starts. Most products start with 25 units. In the Dogs page, Food & Treats and Beds & Housing each have 2 low-stock items (2-5 units) and 2 out-of-stock items (0 units). If a low-stock item sells out, it goes back to its low-stock number when the server starts again. Accounts and orders are kept in their `.json` files.
 
 ## Running on Render
 
@@ -32,7 +32,7 @@ Notes for the free plan:
 
 | File | Holds |
 | --- | --- |
-| `data/products.json` | Catalog: SKU, title, category, price in centavos, stock, description |
+| `data/products.json` | Catalog: SKU, title, category, price in centavos, stock, baseStock (starting stock), description |
 | `data/accounts.json` | Accounts: name, email, phone, address, profile picture, salt and scrypt password hash, role |
 | `data/orders.json` | Orders with item snapshots (title, unit price, option, quantity), totals, status |
 
