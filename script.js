@@ -287,7 +287,6 @@ const profileShipping = document.querySelector("#profile-shipping");
 const ordersEmpty = document.querySelector("#orders-empty");
 const ordersList = document.querySelector("#orders-list");
 const signoutBtn = document.querySelector("#signout-btn");
-const accountCloseBtn = accountDialog.querySelector(".dialog-close");
 const showSignupBtn = document.querySelector("#show-signup");
 const showSigninBtn = document.querySelector("#show-signin");
 const avatarPreview = document.querySelector("#avatar-preview");
@@ -1030,15 +1029,15 @@ function setAuthView(view) {
   hidePasswords();
 }
 
-/* The whole store stays locked until a user signs in or creates an account. */
-function setAuthGate(locked) {
-  authGate = locked;
-  document.body.classList.toggle("auth-locked", locked);
-  if (accountCloseBtn) accountCloseBtn.hidden = locked;
-  if (locked && !currentUser) {
-    setAuthView("signin");
-    if (!accountDialog.open) accountDialog.showModal();
-  }
+/* Signed-out visitors can look at the Dog home page. All features need an account. */
+function openSignIn() {
+  setAuthView("signin");
+  if (!accountDialog.open) accountDialog.showModal();
+}
+
+function setAuthGate(signedOut) {
+  authGate = signedOut;
+  document.body.classList.toggle("auth-locked", signedOut);
 }
 
 function updateAccountUI() {
@@ -1238,21 +1237,19 @@ signoutBtn.addEventListener("click", async () => {
   userOrders = [];
   updateAccountUI();
   setAuthGate(true);
+  if (accountDialog.open) accountDialog.close();
+  showHomePage();
 });
 
 showSignupBtn.addEventListener("click", () => setAuthView("signup"));
 showSigninBtn.addEventListener("click", () => setAuthView("signin"));
 
-/* The sign-in window cannot be closed while the store is locked */
-accountDialog.addEventListener("cancel", event => {
-  if (authGate) event.preventDefault();
-});
-
+/* Guests can close the sign-in window and keep looking at the Dog home page. */
 profileButton.addEventListener("click", () => {
   authNote.textContent = "";
   updateAccountUI();
   if (!currentUser) {
-    setAuthGate(true);
+    openSignIn();
     return;
   }
   if (!accountDialog.open) accountDialog.showModal();
@@ -1459,6 +1456,66 @@ function applyView() {
   emptyMessage.textContent = query ? "No products match your search." : "No products in this category yet.";
   emptyMessage.style.display = visibleCount ? "none" : "block";
 }
+
+/* Guests and signed-out users see the Dog page as the home page. */
+function showHomePage() {
+  state.animal = "dog";
+  state.category = "all";
+  state.query = "";
+  state.sort = "default";
+  searchInput.value = "";
+  sortSelect.value = "default";
+  animalButtons.forEach(button => button.classList.toggle("is-active", button.dataset.view === "dog"));
+  filterButtons.forEach(button => button.classList.toggle("is-active", button.dataset.view === "all"));
+  applyView();
+}
+
+/* Guests see the Dog home page, but every store control opens the sign-in window. */
+const GUEST_BLOCK_SELECTOR = ".store-frame button, .store-frame input, .store-frame select, " +
+  ".store-frame textarea, .store-frame a, .store-frame label, .store-frame .product-card, " +
+  ".store-frame [role='button']";
+
+function blocksGuest(target) {
+  if (currentUser || !(target instanceof Element)) return false;
+  if (!target.closest(".store-frame")) return false;
+  return Boolean(target.closest(GUEST_BLOCK_SELECTOR));
+}
+
+function stopGuestEvent(event) {
+  event.preventDefault();
+  event.stopPropagation();
+  event.stopImmediatePropagation();
+}
+
+document.addEventListener("click", event => {
+  if (!blocksGuest(event.target)) return;
+  stopGuestEvent(event);
+  openSignIn();
+}, true);
+
+document.addEventListener("keydown", event => {
+  const target = event.target;
+  if (!blocksGuest(target)) return;
+  if (!(target.matches("input, select, textarea") || event.key === "Enter" || event.key === " ")) return;
+  stopGuestEvent(event);
+  openSignIn();
+}, true);
+
+["input", "change", "submit"].forEach(type => {
+  document.addEventListener(type, event => {
+    if (!blocksGuest(event.target)) return;
+    stopGuestEvent(event);
+    openSignIn();
+  }, true);
+});
+
+document.addEventListener("focusin", event => {
+  const target = event.target;
+  if (currentUser || !(target instanceof Element)) return;
+  if (!target.closest(".store-frame") || !target.matches("input, select, textarea")) return;
+  target.blur();
+  openSignIn();
+});
 
 animalButtons.forEach(button => {
   button.addEventListener("click", () => {

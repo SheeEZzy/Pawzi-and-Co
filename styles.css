@@ -1063,8 +1063,7 @@ body{
 .order-meta{ margin: 0 0 6px; font-size: 12px; opacity: .75; }
 
 [hidden]{ display: none !important; }
-body.auth-locked{ overflow: hidden; }
-body.auth-locked .store-frame{ visibility: hidden; }
+/* Signed-out visitors see the Dog home page. Store controls open the sign-in window. */
 .sr-only{
   position: absolute;
   width: 1px;
